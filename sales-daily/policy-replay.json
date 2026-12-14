@@ -1,0 +1,244 @@
+{
+  "problem": "resolve pre-normalized evidence only; no raw-note extraction or LLM",
+  "cases": 10,
+  "correct": {
+    "first_hit": 2,
+    "source_policy": 10
+  },
+  "details": [
+    {
+      "id": "P01",
+      "field": "budget_cny",
+      "input": [
+        {
+          "key": "quote",
+          "value": "68000",
+          "source": "quote_system",
+          "verified": true,
+          "recency": "2026-09-17",
+          "replaces": null
+        },
+        {
+          "key": "budget",
+          "value": "80000",
+          "source": "visit_note",
+          "verified": false,
+          "recency": "2026-09-17",
+          "replaces": null
+        }
+      ],
+      "expected": "80000",
+      "first_hit": "68000",
+      "source_policy": "80000"
+    },
+    {
+      "id": "P02",
+      "field": "owner",
+      "input": [
+        {
+          "key": "author",
+          "value": "演示记录员",
+          "source": "author_name",
+          "verified": true,
+          "recency": "2026-09-17",
+          "replaces": null
+        }
+      ],
+      "expected": "MISSING",
+      "first_hit": "演示记录员",
+      "source_policy": "MISSING"
+    },
+    {
+      "id": "P03",
+      "field": "owner",
+      "input": [
+        {
+          "key": "recent-draft",
+          "value": "演示专员乙",
+          "source": "crm_draft",
+          "verified": false,
+          "recency": "2026-09-18",
+          "replaces": null
+        },
+        {
+          "key": "issued",
+          "value": "演示专员甲",
+          "source": "crm_assignment",
+          "verified": true,
+          "recency": "2026-09-15",
+          "replaces": null
+        }
+      ],
+      "expected": "演示专员甲",
+      "first_hit": "演示专员乙",
+      "source_policy": "演示专员甲"
+    },
+    {
+      "id": "P04",
+      "field": "owner",
+      "input": [
+        {
+          "key": "issued",
+          "value": "演示专员甲",
+          "source": "crm_assignment",
+          "verified": true,
+          "recency": "2026-09-14",
+          "replaces": null
+        },
+        {
+          "key": "handoff",
+          "value": "演示专员乙",
+          "source": "signed_handoff",
+          "verified": true,
+          "recency": "2026-09-17",
+          "replaces": null
+        }
+      ],
+      "expected": "CONFLICT",
+      "first_hit": "演示专员甲",
+      "source_policy": "CONFLICT"
+    },
+    {
+      "id": "P05",
+      "field": "owner",
+      "input": [
+        {
+          "key": "issued",
+          "value": "演示专员甲",
+          "source": "crm_assignment",
+          "verified": true,
+          "recency": "2026-09-14",
+          "replaces": null
+        },
+        {
+          "key": "handoff",
+          "value": "演示专员乙",
+          "source": "signed_handoff",
+          "verified": true,
+          "recency": "2026-09-17",
+          "replaces": "issued"
+        }
+      ],
+      "expected": "演示专员乙",
+      "first_hit": "演示专员甲",
+      "source_policy": "演示专员乙"
+    },
+    {
+      "id": "P06",
+      "field": "budget_cny",
+      "input": [
+        {
+          "key": "note-1",
+          "value": "33000",
+          "source": "visit_note",
+          "verified": false,
+          "recency": "2026-09-17",
+          "replaces": null
+        },
+        {
+          "key": "draft-1",
+          "value": "33000",
+          "source": "crm_draft",
+          "verified": false,
+          "recency": "2026-09-17",
+          "replaces": null
+        }
+      ],
+      "expected": "33000",
+      "first_hit": "33000",
+      "source_policy": "33000"
+    },
+    {
+      "id": "P07",
+      "field": "budget_cny",
+      "input": [
+        {
+          "key": "note-1",
+          "value": "UNRESOLVED",
+          "source": "visit_note",
+          "verified": false,
+          "recency": "2026-09-17",
+          "replaces": null
+        },
+        {
+          "key": "draft-1",
+          "value": "5000",
+          "source": "crm_draft",
+          "verified": false,
+          "recency": "2026-09-17",
+          "replaces": null
+        }
+      ],
+      "expected": "UNRESOLVED",
+      "first_hit": "UNRESOLVED",
+      "source_policy": "UNRESOLVED"
+    },
+    {
+      "id": "P08",
+      "field": "customer_status",
+      "input": [
+        {
+          "key": "note-1",
+          "value": "evaluating",
+          "source": "visit_note",
+          "verified": false,
+          "recency": "2026-09-17",
+          "replaces": null
+        },
+        {
+          "key": "draft-1",
+          "value": "pilot",
+          "source": "crm_draft",
+          "verified": false,
+          "recency": "2026-09-18",
+          "replaces": null
+        }
+      ],
+      "expected": "CONFLICT",
+      "first_hit": "evaluating",
+      "source_policy": "CONFLICT"
+    },
+    {
+      "id": "P09",
+      "field": "next_milestone",
+      "input": [
+        {
+          "key": "old-draft",
+          "value": "2026-11-01",
+          "source": "crm_draft",
+          "verified": false,
+          "recency": "2026-09-17",
+          "replaces": null
+        },
+        {
+          "key": "note-new",
+          "value": "2026-11-03",
+          "source": "visit_note",
+          "verified": false,
+          "recency": "2026-09-17",
+          "replaces": "old-draft"
+        }
+      ],
+      "expected": "2026-11-03",
+      "first_hit": "2026-11-01",
+      "source_policy": "2026-11-03"
+    },
+    {
+      "id": "P10",
+      "field": "intent",
+      "input": [
+        {
+          "key": "score",
+          "value": "positive",
+          "source": "lead_score",
+          "verified": true,
+          "recency": "2026-09-17",
+          "replaces": null
+        }
+      ],
+      "expected": "MISSING",
+      "first_hit": "positive",
+      "source_policy": "MISSING"
+    }
+  ]
+}

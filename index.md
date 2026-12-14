@@ -1,17 +1,12 @@
-# 阅读索引
+# 作品集索引
 
-| 你想看什么 | 在哪里看 |
+| 想看什么 | 从哪里开始 |
 |---|---|
-| 5 分钟了解作品边界 | [首页](README.md) |
-| 问答何时回答、部分回答、拒答；如何区分资料缺失、检索失败、生成无依据 | [知识库案例与评测决策图](knowledge-qa/README.md) |
-| 查看制度、问答样本和金标 | [合成制度](knowledge-qa/corpus.md) · [60 条评测样本](knowledge-qa/dataset.jsonl) |
-| 验证问答规则迭代、逐条打分和引用 | [汇总](knowledge-qa/metrics.json) · [v1](knowledge-qa/results-v1.jsonl) · [v2](knowledge-qa/results-v2.jsonl) |
-| 查看销售、主管、总监各看什么；何时阻断提交、如何回流 | [销售日报案例](sales-daily/README.md) |
-| 验证字段和异常的测试记录 | [50 条拜访笔记与金标](sales-daily/annotated-notes.psv) · [逐字段评分表](sales-daily/evidence/offline-field-scores.csv) · [规则结果](sales-daily/evidence/offline-summary.json) |
-| 看本地模型试验、复现方式和未验证事项 | [评测记录](evaluation/README.md) |
+| 业务问题、个人负责范围、产品取舍 | [首页](README.md) |
+| 知识库：部分有答案、证据冲突、检索与生成如何拆开查 | [案例](knowledge-qa/README.md) · [合成制度](knowledge-qa/corpus.md) · [V2 金标](knowledge-qa/benchmark-v2.jsonl) |
+| 日报：谁看哪套模板、关键字段怎么确认、反馈如何进入 BadCase | [案例](sales-daily/README.md) · [角色模板](sales-daily/role-templates.md) · [原型](sales-daily/prototype.html) · [V2 金标](sales-daily/dataset-v2.jsonl) |
+| 开发集、保留集、评分分母、A/B 复现 | [本次评测](evaluation/README.md) |
+| 回顾前稿实验（与本次 V2 不合并） | [V1 对照记录](evaluation/V1-REFERENCE.md) |
+| 技术面试自检及发布前边界 | [面试清单](docs/INTERVIEW.md) · [本人审核清单](REVIEW.md) |
 
-## 面试讲解顺序
-
-1. 先拿一个风险说明为什么不能全自动：没有海外差旅条款不能套用国内时限；两个预算来源冲突不能任选一个回填。
-2. 说清不同角色看到的数据、产品在哪一步收回控制权，再讲指标分母。
-3. 打开原始输入、输出、金标和复测，说明改变了哪条规则以及残留问题。不将模拟用户、人工复核规则或模型输出描述成真实企业项目数据。
+原型下载后在本地浏览器打开；它只演示交互，不向外发送，不连接 CRM。

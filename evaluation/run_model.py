@@ -29,7 +29,7 @@ def rows(case):
    if x['scope'] not in sections: continue
    yield x['id'],'制度：\n'+'\n'.join(sections[x['scope']])+'\n问题：'+x['question']+'\n逐项处理：'+'；'.join(f'{i+1}={f}' for i,f in enumerate(x['fields'])),x['gold']
  else:
-  with (SALES/'annotated-notes.psv').open(encoding='utf8') as f:
+  with (SALES/'archive/v1-four-fields/annotated-notes.psv').open(encoding='utf8') as f:
    for x in csv.DictReader(f,delimiter='|'):
     yield x['case_id'],'记录日期 2026-09-17。\n笔记：'+x['note'],{k:x[k] or None for k in ['budget_cny','next_milestone','intent','customer_status']}
 def now(): return datetime.now(timezone.utc).isoformat()

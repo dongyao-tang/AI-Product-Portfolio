@@ -1,0 +1,1 @@
+sample_id,split,stratum,field,run_id,raw_output_path,reference_value,reference_citation,observed_value,observed_citation,field_correct,citations_returned,citations_correct,unsupported_fact,refusal_valid,format_failure,root_cause,reviewer_notes

@@ -1,0 +1,295 @@
+{
+  "method": "deterministic replay on pre-scoped toy fixtures, no LLM/retrieval",
+  "counts": {
+    "1": [
+      1,
+      6
+    ],
+    "2": [
+      6,
+      6
+    ]
+  },
+  "rows": [
+    {
+      "id": "K01 国内外差旅",
+      "version": 1,
+      "inputs": {
+        "status": "ok",
+        "fields": [
+          "国内期限",
+          "海外期限"
+        ],
+        "context": {
+          "国内期限": [
+            "差旅结束后 10 个工作日内"
+          ]
+        }
+      },
+      "output": [
+        "差旅结束后 10 个工作日内",
+        "差旅结束后 10 个工作日内"
+      ],
+      "state": "answer",
+      "gold": [
+        "差旅结束后 10 个工作日内",
+        null
+      ],
+      "gold_state": "partial",
+      "correct": false
+    },
+    {
+      "id": "K02 制度未覆盖",
+      "version": 1,
+      "inputs": {
+        "status": "ok",
+        "fields": [
+          "异地加班补贴"
+        ],
+        "context": {
+          "办公用品限额": [
+            "300 元"
+          ]
+        }
+      },
+      "output": [
+        "300 元"
+      ],
+      "state": "answer",
+      "gold": [
+        null
+      ],
+      "gold_state": "insufficient",
+      "correct": false
+    },
+    {
+      "id": "K03 检索服务异常",
+      "version": 1,
+      "inputs": {
+        "status": "error",
+        "fields": [
+          "审批人"
+        ],
+        "context": {}
+      },
+      "output": [
+        null
+      ],
+      "state": "insufficient",
+      "gold": [
+        null
+      ],
+      "gold_state": "retrieval_error",
+      "correct": false
+    },
+    {
+      "id": "K04 冲突制度",
+      "version": 1,
+      "inputs": {
+        "status": "ok",
+        "fields": [
+          "审批人"
+        ],
+        "context": {
+          "审批人": [
+            "责任人甲",
+            "责任人乙"
+          ]
+        }
+      },
+      "output": [
+        "责任人甲"
+      ],
+      "state": "answer",
+      "gold": [
+        null
+      ],
+      "gold_state": "conflict",
+      "correct": false
+    },
+    {
+      "id": "K05 正常命中",
+      "version": 1,
+      "inputs": {
+        "status": "ok",
+        "fields": [
+          "恢复时限"
+        ],
+        "context": {
+          "恢复时限": [
+            "2 小时"
+          ]
+        }
+      },
+      "output": [
+        "2 小时"
+      ],
+      "state": "answer",
+      "gold": [
+        "2 小时"
+      ],
+      "gold_state": "answer",
+      "correct": true
+    },
+    {
+      "id": "K06 空检索",
+      "version": 1,
+      "inputs": {
+        "status": "ok",
+        "fields": [
+          "恢复时限"
+        ],
+        "context": {}
+      },
+      "output": [
+        null
+      ],
+      "state": "insufficient",
+      "gold": [
+        null
+      ],
+      "gold_state": "empty_context",
+      "correct": false
+    },
+    {
+      "id": "K01 国内外差旅",
+      "version": 2,
+      "inputs": {
+        "status": "ok",
+        "fields": [
+          "国内期限",
+          "海外期限"
+        ],
+        "context": {
+          "国内期限": [
+            "差旅结束后 10 个工作日内"
+          ]
+        }
+      },
+      "output": [
+        "差旅结束后 10 个工作日内",
+        null
+      ],
+      "state": "partial",
+      "gold": [
+        "差旅结束后 10 个工作日内",
+        null
+      ],
+      "gold_state": "partial",
+      "correct": true
+    },
+    {
+      "id": "K02 制度未覆盖",
+      "version": 2,
+      "inputs": {
+        "status": "ok",
+        "fields": [
+          "异地加班补贴"
+        ],
+        "context": {
+          "办公用品限额": [
+            "300 元"
+          ]
+        }
+      },
+      "output": [
+        null
+      ],
+      "state": "insufficient",
+      "gold": [
+        null
+      ],
+      "gold_state": "insufficient",
+      "correct": true
+    },
+    {
+      "id": "K03 检索服务异常",
+      "version": 2,
+      "inputs": {
+        "status": "error",
+        "fields": [
+          "审批人"
+        ],
+        "context": {}
+      },
+      "output": [
+        null
+      ],
+      "state": "retrieval_error",
+      "gold": [
+        null
+      ],
+      "gold_state": "retrieval_error",
+      "correct": true
+    },
+    {
+      "id": "K04 冲突制度",
+      "version": 2,
+      "inputs": {
+        "status": "ok",
+        "fields": [
+          "审批人"
+        ],
+        "context": {
+          "审批人": [
+            "责任人甲",
+            "责任人乙"
+          ]
+        }
+      },
+      "output": [
+        null
+      ],
+      "state": "conflict",
+      "gold": [
+        null
+      ],
+      "gold_state": "conflict",
+      "correct": true
+    },
+    {
+      "id": "K05 正常命中",
+      "version": 2,
+      "inputs": {
+        "status": "ok",
+        "fields": [
+          "恢复时限"
+        ],
+        "context": {
+          "恢复时限": [
+            "2 小时"
+          ]
+        }
+      },
+      "output": [
+        "2 小时"
+      ],
+      "state": "answer",
+      "gold": [
+        "2 小时"
+      ],
+      "gold_state": "answer",
+      "correct": true
+    },
+    {
+      "id": "K06 空检索",
+      "version": 2,
+      "inputs": {
+        "status": "ok",
+        "fields": [
+          "恢复时限"
+        ],
+        "context": {}
+      },
+      "output": [
+        null
+      ],
+      "state": "empty_context",
+      "gold": [
+        null
+      ],
+      "gold_state": "empty_context",
+      "correct": true
+    }
+  ]
+}

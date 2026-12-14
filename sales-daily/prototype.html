@@ -39,20 +39,28 @@ output{display:block;margin-top:.65rem}
 
 <main>
 <section aria-labelledby="source-title">
-<h2 id="source-title">1. 来源 · S003</h2>
-<blockquote>合成客户 A03：采购说预算 ¥80,000，项目经理记录预算 ¥100,000，未确认哪个有效；2026-11-20 再会。暂不采购；采购状态：搁置。</blockquote>
+<h2 id="source-title">1. 来源 · 合成组合样例</h2>
+<blockquote>合成客户 A03：采购说预算 ¥80,000，项目经理记录预算 ¥100,000，未确认哪个有效；2026-11-20 再会。暂不采购；采购状态：搁置。记录人：演示记录员。</blockquote>
+<p><strong>结构化指派：</strong>工单已确认「演示专员甲」，交接单已确认「演示专员乙」。后者日期较新，但没有替代说明。</p>
 <p class="muted">来自预设合成记录；此页面显示的草稿是设计样例，不是在线模型的输出。</p>
 </section>
 
 <section aria-labelledby="confirm-title">
 <h2 id="confirm-title">2. 核对草稿</h2>
-<dl><dt>下次会议</dt><dd>2026-11-20</dd><dt>采购意向</dt><dd>暂不采购</dd><dt>采购状态</dt><dd>搁置</dd><dt>客户预算</dt><dd id="draft">冲突 · 两条候选未确认</dd></dl>
-<label for="decision">记录你核对后的决策</label>
+<dl><dt>下次会议</dt><dd>2026-11-20</dd><dt>采购意向</dt><dd>暂不采购</dd><dt>采购状态</dt><dd>搁置</dd><dt>客户预算</dt><dd id="draft">冲突 · 两条候选未确认</dd><dt>跟进负责人</dt><dd id="owner-draft">冲突 · 两来源均已确认但互相矛盾</dd></dl>
+<label for="decision">预算核对结论</label>
 <select id="decision">
   <option value="">请选择</option>
   <option value="待核对（不发布金额）">无法确定，保留待核对</option>
   <option value="人民币 80,000 元">已另行核对：采购的 80,000 元正确（模拟）</option>
   <option value="人民币 100,000 元">已另行核对：项目经理的 100,000 元正确（模拟）</option>
+</select>
+<label for="owner-decision">负责人核对结论</label>
+<select id="owner-decision">
+  <option value="">请选择</option>
+  <option value="待核对（不派发）">无法确定，不派发</option>
+  <option value="演示专员甲">已取得授权指派确认：演示专员甲（模拟）</option>
+  <option value="演示专员乙">已取得授权指派确认：演示专员乙（模拟）</option>
 </select>
 <button id="confirm" disabled type="button">确认记录</button>
 <output id="feedback" aria-live="polite">尚未确认，不展示到确认日报。</output>
@@ -71,8 +79,11 @@ output{display:block;margin-top:.65rem}
 <script>
 "use strict";
 let confirmed = '';
+let confirmedOwner = '';
 let role = 'sales';
 const menu = document.getElementById('decision');
+const ownerMenu = document.getElementById('owner-decision');
+const ownerDraft = document.getElementById('owner-draft');
 const approve = document.getElementById('confirm');
 const budget = document.getElementById('draft');
 const feedback = document.getElementById('feedback');
@@ -85,21 +96,26 @@ function render() {
     return;
   }
   const awaiting = confirmed.startsWith('待核对');
+  const ownerAwaiting = confirmedOwner.startsWith('待核对');
   const views = {
-    sales: '合成客户 A03 · 2026-11-20 再会；当前暂不采购；预算：' + confirmed,
-    manager: '搁置阶段 1 条确认记录。预算' + (awaiting ? '存在冲突，禁止汇总，负责人复核。' : '已人工确认；本视图重点是跟进日期，不把预算作收入。'),
-    director: '确认覆盖 1 / 1；' + (awaiting ? '有 1 条预算风险待核对，无可发布金额。' : '本例暂无待核对预算风险；不展示客户原笔记或预测收入。')
+    sales: '合成客户 A03 · 2026-11-20 再会；当前暂不采购；预算：' + confirmed + '；跟进人：' + confirmedOwner,
+    manager: '搁置阶段 1 条确认记录。预算' + (awaiting ? '存在冲突，禁止汇总。' : '已人工确认，不把预算作收入。') +
+      (ownerAwaiting ? '负责人仍有冲突，不派发。' : '人工确认的跟进人：' + confirmedOwner + '。'),
+    director: '确认覆盖 1 / 1；' + (awaiting ? '有预算风险，无可发布金额。' : '暂无待核对预算风险。') +
+      (ownerAwaiting ? '有 1 条跟进归属待核对。' : '无归属冲突；不披露负责人或客户原笔记。')
   };
   report.textContent = views[role];
 }
-menu.addEventListener('change', () => { approve.disabled = !menu.value; });
+const refreshGate = () => { approve.disabled = !menu.value || !ownerMenu.value; };
+menu.addEventListener('change', refreshGate);
+ownerMenu.addEventListener('change', refreshGate);
 approve.addEventListener('click', () => {
-  if (!menu.value) return;
+  if (!menu.value || !ownerMenu.value) return;
   confirmed = menu.value;
+  confirmedOwner = ownerMenu.value;
   budget.textContent = confirmed;
-  feedback.textContent = confirmed.startsWith('待核对') ?
-    '已确认其他字段；金额保持待核对。当前页仅模拟记录冲突反馈。' :
-    '已人工确认；当前页仅模拟记录修订原因「核对来源」，未写入任何系统。';
+  ownerDraft.textContent = confirmedOwner;
+  feedback.textContent = '已确认可发布字段；未核对的金额不得汇总，未核对的负责人不得派发。本页没有实际回写、分配或发布。';
   render();
 });
 roles.forEach(button => button.addEventListener('click', () => {
