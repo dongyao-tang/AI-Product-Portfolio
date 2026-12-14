@@ -15,7 +15,15 @@
 
 ## 复现
 
-本地 [Qwen2.5-0.5B-Instruct GGUF](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF) Q5_K_M，Python + llama-cpp-python 0.3.16（CPU），不需要 API Key。权重 SHA-256 在逐条日志里；权重不随仓库发布。运行参数、时间、输入消息、输出、错误及提示版本一并保留。
+运行命令从仓库根目录执行。用 Python 3.11+（runner 使用标准库的 hashlib.file_digest），准备本地 [Qwen 官方 Q5_K_M GGUF 权重](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/main/qwen2.5-0.5b-instruct-q5_k_m.gguf)。权重 SHA-256 与逐条日志一致：`041474553fcabfc2a2d67903f9d2c2e50bd92528e670da4f33b5d0ce6e59fd55`。CPU 推理使用 llama-cpp-python 0.3.16，无需 API Key；不同平台可能需编译工具链，也不保证重新生成逐字相同。
+
+**只复算已留存的结果（不下载权重、不调用模型）**：
+
+~~~bash
+python evaluation/score_v2.py evaluation/v2-runs/qa-p1.jsonl evaluation/v2-runs/qa-p2.jsonl evaluation/v2-runs/sales-p1.jsonl evaluation/v2-runs/sales-p2.jsonl --output ./score-output
+~~~
+
+将生成的 summary.json 和 field-scores.csv 与 [已归档结果说明](V2-EVIDENCE.md)核对。若在 Linux/macOS 检查知识库冻结文件的完整性，从仓库根目录进入 knowledge-qa，再执行 `sha256sum -c benchmark-v2.sha256`（macOS 可用 `shasum -a 256 -c benchmark-v2.sha256`）。**若自行重跑推理**，再使用以下命令，输出存到新文件，不覆盖已归档记录。
 
 ~~~bash
 python -m pip install llama-cpp-python==0.3.16
@@ -23,7 +31,7 @@ python evaluation/run_v2.py /path/to/model.gguf --case qa --prompt p1 --out ./qa
 python evaluation/run_v2.py /path/to/model.gguf --case qa --prompt p2 --out ./qa-p2.jsonl
 python evaluation/run_v2.py /path/to/model.gguf --case sales --prompt p1 --out ./sales-p1.jsonl
 python evaluation/run_v2.py /path/to/model.gguf --case sales --prompt p2 --out ./sales-p2.jsonl
-python evaluation/score_v2.py qa-p1.jsonl qa-p2.jsonl sales-p1.jsonl sales-p2.jsonl --output ./score-output
+python evaluation/score_v2.py qa-p1.jsonl qa-p2.jsonl sales-p1.jsonl sales-p2.jsonl --output ./rerun-scores
 ~~~
 
 可用 --shard dev 或 --shard holdout 分开运行；续跑用 --resume 跳过已记录的 ID。同一机器可从脚本生成严格评分的计数与 CSV；语义判断仍需打开真实输出、条款和每项金标复核，记录判定。参考答案不得进入 Prompt；保留集不能作为提示示例，不按已经看到的保留题结果修改当前两版。

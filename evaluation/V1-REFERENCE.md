@@ -1,4 +1,6 @@
-# 评测证据与复现
+# V1 归档｜早期规则对照与模型试跑
+
+本页是已经结束的独立实验，不是实习档案，也不是 V2 主结果。当前以 [V2 两案实测报告](V2-EVIDENCE.md)为准。
 
 ## 证据边界
 
@@ -44,9 +46,9 @@ python evaluation/run_model.py /path/to/qwen.gguf --case qa --version p1 --ids K
 python evaluation/score_model.py evaluation/model-runs/*.jsonl
 ```
 
-## 已完成的小样本对照（审核稿）
+## 已完成的小样本对照（归档）
 
-每例固定 6 条，两套提示各跑一次，共保留 24 条真实生成记录：[知识库 p1](model-runs/qa-p1.jsonl)、[知识库 p2](model-runs/qa-p2.jsonl)、[日报 p1](model-runs/sales-p1.jsonl)、[日报 p2](model-runs/sales-p2.jsonl)。查阅[严格评分明细](model-field-scores.csv)与[计数](model-summary.json)。剩余合成样本的模型批次单独补跑，不把样本总量写成已完成的模型规模。
+每例固定 6 条，两套提示各跑一次，共保留 24 条真实生成记录：[知识库 p1](model-runs/qa-p1.jsonl)、[知识库 p2](model-runs/qa-p2.jsonl)、[日报 p1](model-runs/sales-p1.jsonl)、[日报 p2](model-runs/sales-p2.jsonl)。查阅[严格评分明细](model-field-scores.csv)与[计数](model-summary.json)。V1 不补跑；它的 24 条输出不计入 V2 的 220 条。
 
 | 指标 | p1 | p2 |
 |---|---:|---:|
@@ -61,4 +63,4 @@ python evaluation/score_model.py evaluation/model-runs/*.jsonl
 
 **销售日报复测｜S002、S003。** S002 的 p1 把报价混入且列错位；p2 能排出四列，却仍取报价 68,000 元而非预算 80,000 元。S003 的 p2 复述了模板，不等于正确识别预算冲突。p2 的可解析行变多，但字段正确数下降。产品决定：不能把「能解析」当成安全；金额候选经规则确认口径，遇冲突直接留给人，不让模型输出绕过人工确认。
 
-**发布判断：未过模型验收。** 目前仅适合作为个人产品评测作品，不作为可用的业务问答或日报工具。下一轮先做结构化输出约束、条款引用/金额证据校验，再用独立留出集测风险是否真正下降，不以提高样本内数字为目标。
+**V1 历史判断：未过模型业务验收。** 当时考虑的下一步是结构化输出约束、证据校验和独立留出集。该建议仅记录当时的决策背景，不是 V2 当前待执行事项。
