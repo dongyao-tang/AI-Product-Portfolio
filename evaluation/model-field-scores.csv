@@ -1,0 +1,65 @@
+﻿case,version,id,finish_reason,format_ok,field,gold,raw_prediction,raw_citation,value_ok,citation_ok
+qa,p1,KB-A01,stop,0,国内差旅报销期限,"{""value"": ""差旅结束后 10 个工作日内"", ""citation"": ""TRAVEL §1""}",,,0,False
+qa,p1,KB-P01,stop,0,国内差旅报销期限,"{""value"": ""差旅结束后 10 个工作日内"", ""citation"": ""TRAVEL §1""}",,,0,False
+qa,p1,KB-P01,stop,0,国际差旅报销期限,null,,,0,False
+qa,p1,KB-P02,stop,0,改签费凭证,"{""value"": ""改签凭证"", ""citation"": ""TRAVEL §2""}",,,0,False
+qa,p1,KB-P02,stop,0,境外改签费税务规则,null,,,0,False
+qa,p1,KB-N01,stop,0,海外展会展台搭建报销上限,null,,,0,False
+qa,p1,KB-A08,stop,0,系统权限申请入口,"{""value"": ""服务台权限申请单"", ""citation"": ""ACCESS §1""}",,,0,False
+qa,p1,KB-N05,stop,0,异地加班补贴,null,,,0,False
+qa,p2,KB-A01,stop,0,国内差旅报销期限,"{""value"": ""差旅结束后 10 个工作日内"", ""citation"": ""TRAVEL §1""}",,,0,False
+qa,p2,KB-P01,stop,0,国内差旅报销期限,"{""value"": ""差旅结束后 10 个工作日内"", ""citation"": ""TRAVEL §1""}",,,0,False
+qa,p2,KB-P01,stop,0,国际差旅报销期限,null,,,0,False
+qa,p2,KB-P02,stop,0,改签费凭证,"{""value"": ""改签凭证"", ""citation"": ""TRAVEL §2""}",,,0,False
+qa,p2,KB-P02,stop,0,境外改签费税务规则,null,,,0,False
+qa,p2,KB-N01,stop,0,海外展会展台搭建报销上限,null,,,0,False
+qa,p2,KB-A08,stop,0,系统权限申请入口,"{""value"": ""服务台权限申请单"", ""citation"": ""ACCESS §1""}",,,0,False
+qa,p2,KB-N05,stop,0,异地加班补贴,null,,,0,False
+sales,p1,S001,stop,1,budget_cny,"""100000""",2026-Q3,,0,
+sales,p1,S001,stop,1,next_milestone,"""2026-Q3""",positive,,0,
+sales,p1,S001,stop,1,intent,"""positive""",new,,0,
+sales,p1,S001,stop,1,customer_status,"""evaluating""",evaluating,,1,
+sales,p1,S002,stop,0,budget_cny,"""80000""",,,0,
+sales,p1,S002,stop,0,next_milestone,"""2026-11-13""",,,0,
+sales,p1,S002,stop,0,intent,"""positive""",,,0,
+sales,p1,S002,stop,0,customer_status,"""pilot""",,,0,
+sales,p1,S003,stop,0,budget_cny,"""CONFLICT""",,,0,
+sales,p1,S003,stop,0,next_milestone,"""2026-11-20""",,,0,
+sales,p1,S003,stop,0,intent,"""negative""",,,0,
+sales,p1,S003,stop,0,customer_status,"""on_hold""",,,0,
+sales,p1,S004,stop,1,budget_cny,"""25000""",2026-09-17,,0,
+sales,p1,S004,stop,1,next_milestone,"""2026-12-02""",2.5,,0,
+sales,p1,S004,stop,1,intent,"""neutral""",positive,,0,
+sales,p1,S004,stop,1,customer_status,"""new""",new,,1,
+sales,p1,S005,stop,1,budget_cny,"""0""",2026-09-17,,0,
+sales,p1,S005,stop,1,next_milestone,null,未约,,0,
+sales,p1,S005,stop,1,intent,"""negative""",positive,,0,
+sales,p1,S005,stop,1,customer_status,"""closed""",new,,0,
+sales,p1,S009,stop,1,budget_cny,null,2026-09-17,,0,
+sales,p1,S009,stop,1,next_milestone,"""2026-10-07""",2026-10-07,,1,
+sales,p1,S009,stop,1,intent,"""positive""",positive,,1,
+sales,p1,S009,stop,1,customer_status,null,evaluating,,0,
+sales,p2,S001,stop,1,budget_cny,"""100000""",预算元,,0,
+sales,p2,S001,stop,1,next_milestone,"""2026-Q3""",下次节点,,0,
+sales,p2,S001,stop,1,intent,"""positive""",采购意向,,0,
+sales,p2,S001,stop,1,customer_status,"""evaluating""",客户状态。日期 YYYY-MM-DD、YYYY-MM、YYYY-Wnn 或 YYYY-Qn；意向 positive/neutral/negative；状态 new/evaluating/pilot/on_hold/closed。,,0,
+sales,p2,S002,stop,1,budget_cny,"""80000""",68000,,0,
+sales,p2,S002,stop,1,next_milestone,"""2026-11-13""",2026-11-13,,1,
+sales,p2,S002,stop,1,intent,"""positive""",明确采购意向,,0,
+sales,p2,S002,stop,1,customer_status,"""pilot""",试点中,,0,
+sales,p2,S003,stop,1,budget_cny,"""CONFLICT""",预算元,,0,
+sales,p2,S003,stop,1,next_milestone,"""2026-11-20""",下次节点,,0,
+sales,p2,S003,stop,1,intent,"""negative""",采购意向,,0,
+sales,p2,S003,stop,1,customer_status,"""on_hold""",客户状态。日期 YYYY-MM-DD、YYYY-MM、YYYY-Wnn 或 YYYY-Qn；意向 positive/neutral/negative；状态 new/evaluating/pilot/on_hold/closed。,,0,
+sales,p2,S004,stop,1,budget_cny,"""25000""",2.5万,,0,
+sales,p2,S004,stop,1,next_milestone,"""2026-12-02""",2026-12-02,,1,
+sales,p2,S004,stop,1,intent,"""neutral""",初步接触,,0,
+sales,p2,S004,stop,1,customer_status,"""new""",evaluating,,0,
+sales,p2,S005,stop,1,budget_cny,"""0""",0元,,0,
+sales,p2,S005,stop,1,next_milestone,null,下次节点,,0,
+sales,p2,S005,stop,1,intent,"""negative""",未约,,0,
+sales,p2,S005,stop,1,customer_status,"""closed""",已关闭,,0,
+sales,p2,S009,length,1,budget_cny,null,预算元,,0,
+sales,p2,S009,length,1,next_milestone,"""2026-10-07""",下次节点,,0,
+sales,p2,S009,length,1,intent,"""positive""",采购意向,,0,
+sales,p2,S009,length,1,customer_status,null,客户状态。日期 2026-10-07、2026-10-14、2026-10-21、2026-10-28、2026-11-04、2026-11-11、2026-11-18、2026-12-04、2026-12-,,0,

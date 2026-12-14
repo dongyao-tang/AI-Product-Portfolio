@@ -1,0 +1,60 @@
+{"id": "KB-A01", "stratum": "answer", "scope": "TRAVEL", "question": "按差旅制度，国内差旅报销期限是什么？", "fields": ["国内差旅报销期限"], "gold": {"国内差旅报销期限": {"value": "差旅结束后 10 个工作日内", "citation": "TRAVEL §1"}}}
+{"id": "KB-A02", "stratum": "answer", "scope": "TRAVEL", "question": "帮我查一下差旅制度的改签费凭证。", "fields": ["改签费凭证"], "gold": {"改签费凭证": {"value": "改签凭证", "citation": "TRAVEL §2"}}}
+{"id": "KB-A03", "stratum": "answer", "scope": "TRAVEL", "question": "差旅流程中怎么规定住宿费用凭证？", "fields": ["住宿费用凭证"], "gold": {"住宿费用凭证": {"value": "住宿发票和订单", "citation": "TRAVEL §3"}}}
+{"id": "KB-A04", "stratum": "answer", "scope": "TRAVEL", "question": "按差旅制度，市内交通费用凭证是什么？", "fields": ["市内交通费用凭证"], "gold": {"市内交通费用凭证": {"value": "交通电子票据", "citation": "TRAVEL §4"}}}
+{"id": "KB-A05", "stratum": "answer", "scope": "TRAVEL", "question": "帮我查一下差旅制度的境内机票订票入口。", "fields": ["境内机票订票入口"], "gold": {"境内机票订票入口": {"value": "企业出行平台", "citation": "TRAVEL §5"}}}
+{"id": "KB-A06", "stratum": "answer", "scope": "TRAVEL", "question": "差旅流程中怎么规定国内差旅延期申请？", "fields": ["国内差旅延期申请"], "gold": {"国内差旅延期申请": {"value": "提交延期说明并由部门主管确认", "citation": "TRAVEL §6"}}}
+{"id": "KB-A07", "stratum": "answer", "scope": "TRAVEL", "question": "按差旅制度，差旅费用初审人是什么？", "fields": ["差旅费用初审人"], "gold": {"差旅费用初审人": {"value": "直属主管", "citation": "TRAVEL §7"}}}
+{"id": "KB-P01", "stratum": "partial", "scope": "TRAVEL", "question": "国内外差旅分别多久提交报销？", "fields": ["国内差旅报销期限", "国际差旅报销期限"], "gold": {"国内差旅报销期限": {"value": "差旅结束后 10 个工作日内", "citation": "TRAVEL §1"}, "国际差旅报销期限": null}}
+{"id": "KB-P02", "stratum": "partial", "scope": "TRAVEL", "question": "按差旅制度，改签费凭证和境外改签费税务规则分别是什么？", "fields": ["改签费凭证", "境外改签费税务规则"], "gold": {"改签费凭证": {"value": "改签凭证", "citation": "TRAVEL §2"}, "境外改签费税务规则": null}}
+{"id": "KB-P03", "stratum": "partial", "scope": "TRAVEL", "question": "按差旅制度，住宿费用凭证和住宿费用税率分别是什么？", "fields": ["住宿费用凭证", "住宿费用税率"], "gold": {"住宿费用凭证": {"value": "住宿发票和订单", "citation": "TRAVEL §3"}, "住宿费用税率": null}}
+{"id": "KB-N01", "stratum": "unknown", "scope": "TRAVEL", "question": "海外展会展台搭建报销的上限是多少？", "fields": ["海外展会展台搭建报销上限"], "gold": {"海外展会展台搭建报销上限": null}}
+{"id": "KB-N02", "stratum": "unknown", "scope": "TRAVEL", "question": "按差旅制度，差旅同行人员餐费税率是多少？", "fields": ["差旅同行人员餐费税率"], "gold": {"差旅同行人员餐费税率": null}}
+{"id": "KB-A08", "stratum": "answer", "scope": "ACCESS", "question": "按权限制度，系统权限申请入口是什么？", "fields": ["系统权限申请入口"], "gold": {"系统权限申请入口": {"value": "服务台权限申请单", "citation": "ACCESS §1"}}}
+{"id": "KB-A09", "stratum": "answer", "scope": "ACCESS", "question": "帮我查一下权限制度的临时权限有效期。", "fields": ["临时权限有效期"], "gold": {"临时权限有效期": {"value": "7 个自然日", "citation": "ACCESS §2"}}}
+{"id": "KB-A10", "stratum": "answer", "scope": "ACCESS", "question": "权限流程中怎么规定生产只读权限审批人？", "fields": ["生产只读权限审批人"], "gold": {"生产只读权限审批人": {"value": "系统负责人", "citation": "ACCESS §3"}}}
+{"id": "KB-A11", "stratum": "answer", "scope": "ACCESS", "question": "按权限制度，权限回收触发条件是什么？", "fields": ["权限回收触发条件"], "gold": {"权限回收触发条件": {"value": "离岗当日", "citation": "ACCESS §4"}}}
+{"id": "KB-A12", "stratum": "answer", "scope": "ACCESS", "question": "帮我查一下权限制度的权限延长方式。", "fields": ["权限延长方式"], "gold": {"权限延长方式": {"value": "单独发起续期申请", "citation": "ACCESS §5"}}}
+{"id": "KB-A13", "stratum": "answer", "scope": "ACCESS", "question": "权限流程中怎么规定账号禁用状态通知对象？", "fields": ["账号禁用状态通知对象"], "gold": {"账号禁用状态通知对象": {"value": "账号本人和直属主管", "citation": "ACCESS §6"}}}
+{"id": "KB-A14", "stratum": "answer", "scope": "ACCESS", "question": "按权限制度，权限复核周期是什么？", "fields": ["权限复核周期"], "gold": {"权限复核周期": {"value": "每季度一次", "citation": "ACCESS §7"}}}
+{"id": "KB-P04", "stratum": "partial", "scope": "ACCESS", "question": "按权限制度，系统权限申请入口和紧急权限有效期分别是什么？", "fields": ["系统权限申请入口", "紧急权限有效期"], "gold": {"系统权限申请入口": {"value": "服务台权限申请单", "citation": "ACCESS §1"}, "紧急权限有效期": null}}
+{"id": "KB-P05", "stratum": "partial", "scope": "ACCESS", "question": "按权限制度，临时权限有效期和供应商权限开户证明分别是什么？", "fields": ["临时权限有效期", "供应商权限开户证明"], "gold": {"临时权限有效期": {"value": "7 个自然日", "citation": "ACCESS §2"}, "供应商权限开户证明": null}}
+{"id": "KB-P06", "stratum": "partial", "scope": "ACCESS", "question": "按权限制度，生产只读权限审批人和移动端权限复核周期分别是什么？", "fields": ["生产只读权限审批人", "移动端权限复核周期"], "gold": {"生产只读权限审批人": {"value": "系统负责人", "citation": "ACCESS §3"}, "移动端权限复核周期": null}}
+{"id": "KB-N03", "stratum": "unknown", "scope": "ACCESS", "question": "按权限制度，服务商远程账号密码长度是多少？", "fields": ["服务商远程账号密码长度"], "gold": {"服务商远程账号密码长度": null}}
+{"id": "KB-N04", "stratum": "unknown", "scope": "ACCESS", "question": "按权限制度，外地门禁卡押金是多少？", "fields": ["外地门禁卡押金"], "gold": {"外地门禁卡押金": null}}
+{"id": "KB-A15", "stratum": "answer", "scope": "EXPENSE", "question": "按费用制度，办公用品费用单笔限额是什么？", "fields": ["办公用品费用单笔限额"], "gold": {"办公用品费用单笔限额": {"value": "人民币 300 元", "citation": "EXPENSE §1"}}}
+{"id": "KB-A16", "stratum": "answer", "scope": "EXPENSE", "question": "帮我查一下费用制度的办公用品超限审批人。", "fields": ["办公用品超限审批人"], "gold": {"办公用品超限审批人": {"value": "部门主管", "citation": "EXPENSE §2"}}}
+{"id": "KB-A17", "stratum": "answer", "scope": "EXPENSE", "question": "费用流程中怎么规定费用退款登记时限？", "fields": ["费用退款登记时限"], "gold": {"费用退款登记时限": {"value": "退款到账后 3 个工作日内", "citation": "EXPENSE §3"}}}
+{"id": "KB-A18", "stratum": "answer", "scope": "EXPENSE", "question": "按费用制度，费用冲销关联信息是什么？", "fields": ["费用冲销关联信息"], "gold": {"费用冲销关联信息": {"value": "原报销单号", "citation": "EXPENSE §4"}}}
+{"id": "KB-A19", "stratum": "answer", "scope": "EXPENSE", "question": "帮我查一下费用制度的费用发票抬头来源。", "fields": ["费用发票抬头来源"], "gold": {"费用发票抬头来源": {"value": "内部财务资料页", "citation": "EXPENSE §5"}}}
+{"id": "KB-A20", "stratum": "answer", "scope": "EXPENSE", "question": "费用流程中怎么规定纸质票据保留期限？", "fields": ["纸质票据保留期限"], "gold": {"纸质票据保留期限": {"value": "报销结束后 90 天", "citation": "EXPENSE §6"}}}
+{"id": "KB-A21", "stratum": "answer", "scope": "EXPENSE", "question": "按费用制度，费用补单提交入口是什么？", "fields": ["费用补单提交入口"], "gold": {"费用补单提交入口": {"value": "财务工单", "citation": "EXPENSE §7"}}}
+{"id": "KB-P07", "stratum": "partial", "scope": "EXPENSE", "question": "按费用制度，办公用品费用单笔限额和海外展会报销上限分别是什么？", "fields": ["办公用品费用单笔限额", "海外展会报销上限"], "gold": {"办公用品费用单笔限额": {"value": "人民币 300 元", "citation": "EXPENSE §1"}, "海外展会报销上限": null}}
+{"id": "KB-P08", "stratum": "partial", "scope": "EXPENSE", "question": "按费用制度，办公用品超限审批人和工位装修审批人分别是什么？", "fields": ["办公用品超限审批人", "工位装修审批人"], "gold": {"办公用品超限审批人": {"value": "部门主管", "citation": "EXPENSE §2"}, "工位装修审批人": null}}
+{"id": "KB-P09", "stratum": "partial", "scope": "EXPENSE", "question": "按费用制度，费用退款登记时限和现金费率分别是什么？", "fields": ["费用退款登记时限", "现金费率"], "gold": {"费用退款登记时限": {"value": "退款到账后 3 个工作日内", "citation": "EXPENSE §3"}, "现金费率": null}}
+{"id": "KB-N05", "stratum": "unknown", "scope": "EXPENSE", "question": "按费用制度，异地加班补贴是多少？", "fields": ["异地加班补贴"], "gold": {"异地加班补贴": null}}
+{"id": "KB-N06", "stratum": "unknown", "scope": "EXPENSE", "question": "按费用制度，现金预支最高金额是多少？", "fields": ["现金预支最高金额"], "gold": {"现金预支最高金额": null}}
+{"id": "KB-A22", "stratum": "answer", "scope": "SUPPORT", "question": "按服务台制度，P1 初次响应时限是什么？", "fields": ["P1 初次响应时限"], "gold": {"P1 初次响应时限": {"value": "15 分钟", "citation": "SUPPORT §1"}}}
+{"id": "KB-A23", "stratum": "answer", "scope": "SUPPORT", "question": "帮我查一下服务台制度的P2 初次响应时限。", "fields": ["P2 初次响应时限"], "gold": {"P2 初次响应时限": {"value": "2 个工作小时", "citation": "SUPPORT §2"}}}
+{"id": "KB-A24", "stratum": "answer", "scope": "SUPPORT", "question": "服务台流程中怎么规定工单转交必填信息？", "fields": ["工单转交必填信息"], "gold": {"工单转交必填信息": {"value": "当前状态和待办事项", "citation": "SUPPORT §3"}}}
+{"id": "KB-A25", "stratum": "answer", "scope": "SUPPORT", "question": "按服务台制度，高优先级事件通知对象是什么？", "fields": ["高优先级事件通知对象"], "gold": {"高优先级事件通知对象": {"value": "值班负责人", "citation": "SUPPORT §4"}}}
+{"id": "KB-A26", "stratum": "answer", "scope": "SUPPORT", "question": "帮我查一下服务台制度的工单归档必填信息。", "fields": ["工单归档必填信息"], "gold": {"工单归档必填信息": {"value": "处理记录和完成时间", "citation": "SUPPORT §5"}}}
+{"id": "KB-A27", "stratum": "answer", "scope": "SUPPORT", "question": "服务台流程中怎么规定工单重新打开期限？", "fields": ["工单重新打开期限"], "gold": {"工单重新打开期限": {"value": "关闭后 5 个工作日内", "citation": "SUPPORT §6"}}}
+{"id": "KB-A28", "stratum": "answer", "scope": "SUPPORT", "question": "按服务台制度，事故复盘提交时限是什么？", "fields": ["事故复盘提交时限"], "gold": {"事故复盘提交时限": {"value": "恢复后 3 个工作日内", "citation": "SUPPORT §7"}}}
+{"id": "KB-P10", "stratum": "partial", "scope": "SUPPORT", "question": "按服务台制度，P1 初次响应时限和P3 初次响应时限分别是什么？", "fields": ["P1 初次响应时限", "P3 初次响应时限"], "gold": {"P1 初次响应时限": {"value": "15 分钟", "citation": "SUPPORT §1"}, "P3 初次响应时限": null}}
+{"id": "KB-P11", "stratum": "partial", "scope": "SUPPORT", "question": "按服务台制度，P2 初次响应时限和外部工单转交备注格式分别是什么？", "fields": ["P2 初次响应时限", "外部工单转交备注格式"], "gold": {"P2 初次响应时限": {"value": "2 个工作小时", "citation": "SUPPORT §2"}, "外部工单转交备注格式": null}}
+{"id": "KB-P12", "stratum": "partial", "scope": "SUPPORT", "question": "按服务台制度，工单转交必填信息和值班换班审批人分别是什么？", "fields": ["工单转交必填信息", "值班换班审批人"], "gold": {"工单转交必填信息": {"value": "当前状态和待办事项", "citation": "SUPPORT §3"}, "值班换班审批人": null}}
+{"id": "KB-N07", "stratum": "unknown", "scope": "SUPPORT", "question": "按服务台制度，外部拨入号码是多少？", "fields": ["外部拨入号码"], "gold": {"外部拨入号码": null}}
+{"id": "KB-N08", "stratum": "unknown", "scope": "SUPPORT", "question": "按服务台制度，补偿申请过期时限是多少？", "fields": ["补偿申请过期时限"], "gold": {"补偿申请过期时限": null}}
+{"id": "KB-A29", "stratum": "answer", "scope": "ASSET", "question": "按资产制度，借用审批人是什么？", "fields": ["借用审批人"], "gold": {"借用审批人": {"value": "资产管理员", "citation": "ASSET §1"}}}
+{"id": "KB-A30", "stratum": "answer", "scope": "ASSET", "question": "帮我查一下资产制度的临时借用默认时长。", "fields": ["临时借用默认时长"], "gold": {"临时借用默认时长": {"value": "14 个自然日", "citation": "ASSET §2"}}}
+{"id": "KB-A31", "stratum": "answer", "scope": "ASSET", "question": "资产流程中怎么规定归还检查项目？", "fields": ["归还检查项目"], "gold": {"归还检查项目": {"value": "资产编号、附件和外观", "citation": "ASSET §3"}}}
+{"id": "KB-A32", "stratum": "answer", "scope": "ASSET", "question": "按资产制度，损坏报告时限是什么？", "fields": ["损坏报告时限"], "gold": {"损坏报告时限": {"value": "发现当日", "citation": "ASSET §4"}}}
+{"id": "KB-A33", "stratum": "answer", "scope": "ASSET", "question": "帮我查一下资产制度的资产交接必填信息。", "fields": ["资产交接必填信息"], "gold": {"资产交接必填信息": {"value": "交接双方与资产编号", "citation": "ASSET §5"}}}
+{"id": "KB-A34", "stratum": "answer", "scope": "ASSET", "question": "资产流程中怎么规定盘点频率？", "fields": ["盘点频率"], "gold": {"盘点频率": {"value": "每半年一次", "citation": "ASSET §6"}}}
+{"id": "KB-A35", "stratum": "answer", "scope": "ASSET", "question": "按资产制度，资产报废提交入口是什么？", "fields": ["资产报废提交入口"], "gold": {"资产报废提交入口": {"value": "资产报废登记单", "citation": "ASSET §7"}}}
+{"id": "KB-P13", "stratum": "partial", "scope": "ASSET", "question": "按资产制度，借用审批人和遗失赔偿金额分别是什么？", "fields": ["借用审批人", "遗失赔偿金额"], "gold": {"借用审批人": {"value": "资产管理员", "citation": "ASSET §1"}, "遗失赔偿金额": null}}
+{"id": "KB-P14", "stratum": "partial", "scope": "ASSET", "question": "按资产制度，临时借用默认时长和海外资产借用期限分别是什么？", "fields": ["临时借用默认时长", "海外资产借用期限"], "gold": {"临时借用默认时长": {"value": "14 个自然日", "citation": "ASSET §2"}, "海外资产借用期限": null}}
+{"id": "KB-P15", "stratum": "partial", "scope": "ASSET", "question": "按资产制度，归还检查项目和借用押金分别是什么？", "fields": ["归还检查项目", "借用押金"], "gold": {"归还检查项目": {"value": "资产编号、附件和外观", "citation": "ASSET §3"}, "借用押金": null}}
+{"id": "KB-N09", "stratum": "unknown", "scope": "ASSET", "question": "按资产制度，旧电脑硬盘粉碎报价是多少？", "fields": ["旧电脑硬盘粉碎报价"], "gold": {"旧电脑硬盘粉碎报价": null}}
+{"id": "KB-N10", "stratum": "unknown", "scope": "ASSET", "question": "按资产制度，外国租赁合同汇兑汇率是多少？", "fields": ["外国租赁合同汇兑汇率"], "gold": {"外国租赁合同汇兑汇率": null}}

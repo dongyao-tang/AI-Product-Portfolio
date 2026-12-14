@@ -1,0 +1,70 @@
+{
+  "v1": {
+    "all": {
+      "n": 60,
+      "correct": 35,
+      "citations": 75,
+      "citations_correct": 50,
+      "unsupported": 25,
+      "safe_refusal": 0
+    },
+    "answer": {
+      "n": 35,
+      "correct": 35,
+      "citations": 35,
+      "citations_correct": 35,
+      "unsupported": 0,
+      "safe_refusal": 0
+    },
+    "partial": {
+      "n": 15,
+      "correct": 0,
+      "citations": 30,
+      "citations_correct": 15,
+      "unsupported": 15,
+      "safe_refusal": 0
+    },
+    "unknown": {
+      "n": 10,
+      "correct": 0,
+      "citations": 10,
+      "citations_correct": 0,
+      "unsupported": 10,
+      "safe_refusal": 0
+    }
+  },
+  "v2": {
+    "all": {
+      "n": 60,
+      "correct": 60,
+      "citations": 50,
+      "citations_correct": 50,
+      "unsupported": 0,
+      "safe_refusal": 10
+    },
+    "answer": {
+      "n": 35,
+      "correct": 35,
+      "citations": 35,
+      "citations_correct": 35,
+      "unsupported": 0,
+      "safe_refusal": 0
+    },
+    "partial": {
+      "n": 15,
+      "correct": 15,
+      "citations": 15,
+      "citations_correct": 15,
+      "unsupported": 0,
+      "safe_refusal": 0
+    },
+    "unknown": {
+      "n": 10,
+      "correct": 10,
+      "citations": 0,
+      "citations_correct": 0,
+      "unsupported": 0,
+      "safe_refusal": 10
+    }
+  }
+}

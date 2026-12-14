@@ -1,0 +1,58 @@
+{
+  "qa-p1": {
+    "attempted": 6,
+    "generated": 6,
+    "other_samples": 4,
+    "format_ok": 0,
+    "correct": 0,
+    "fully_grounded": 0,
+    "cites": 0,
+    "cites_ok": 0,
+    "unsupported_on_absent_fields": 0,
+    "known_omission": 4,
+    "safe_refusal": 0,
+    "unknown_samples": 2
+  },
+  "qa-p2": {
+    "attempted": 6,
+    "generated": 6,
+    "other_samples": 4,
+    "format_ok": 0,
+    "correct": 0,
+    "fully_grounded": 0,
+    "cites": 0,
+    "cites_ok": 0,
+    "unsupported_on_absent_fields": 0,
+    "known_omission": 4,
+    "safe_refusal": 0,
+    "unknown_samples": 2
+  },
+  "sales-p1": {
+    "attempted": 6,
+    "generated": 6,
+    "other_samples": 6,
+    "format_ok": 4,
+    "correct": 4,
+    "fields": 24,
+    "state_present_n": 20,
+    "state_present_ok": 4,
+    "state_CONFLICT_n": 1,
+    "state_CONFLICT_ok": 0,
+    "state_missing_n": 3,
+    "state_missing_ok": 0
+  },
+  "sales-p2": {
+    "attempted": 6,
+    "generated": 6,
+    "other_samples": 6,
+    "format_ok": 6,
+    "correct": 2,
+    "fields": 24,
+    "state_present_n": 20,
+    "state_present_ok": 2,
+    "state_CONFLICT_n": 1,
+    "state_CONFLICT_ok": 0,
+    "state_missing_n": 3,
+    "state_missing_ok": 0
+  }
+}

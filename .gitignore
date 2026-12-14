@@ -1,0 +1,12 @@
+.env
+.env.*
+*.key
+*.pem
+*.gguf
+*.safetensors
+*.db
+*.sqlite*
+*.log
+__pycache__/
+.venv/
+.DS_Store

@@ -1,0 +1,83 @@
+{
+  "engine": "Python standard library, deterministic regex/rules; no model or prompt",
+  "cases": 50,
+  "dataset_type": "synthetic, same development set for both rounds",
+  "results": {
+    "v1": {
+      "all": {
+        "correct": 185,
+        "total": 200
+      },
+      "field:budget_cny": {
+        "correct": 35,
+        "total": 50
+      },
+      "state:value": {
+        "correct": 132,
+        "total": 139
+      },
+      "field:next_milestone": {
+        "correct": 50,
+        "total": 50
+      },
+      "field:intent": {
+        "correct": 50,
+        "total": 50
+      },
+      "field:customer_status": {
+        "correct": 50,
+        "total": 50
+      },
+      "state:conflict": {
+        "correct": 4,
+        "total": 6
+      },
+      "state:missing": {
+        "correct": 47,
+        "total": 49
+      },
+      "state:unresolved": {
+        "correct": 2,
+        "total": 6
+      }
+    },
+    "v2": {
+      "all": {
+        "correct": 198,
+        "total": 200
+      },
+      "field:budget_cny": {
+        "correct": 48,
+        "total": 50
+      },
+      "state:value": {
+        "correct": 138,
+        "total": 139
+      },
+      "field:next_milestone": {
+        "correct": 50,
+        "total": 50
+      },
+      "field:intent": {
+        "correct": 50,
+        "total": 50
+      },
+      "field:customer_status": {
+        "correct": 50,
+        "total": 50
+      },
+      "state:conflict": {
+        "correct": 6,
+        "total": 6
+      },
+      "state:missing": {
+        "correct": 49,
+        "total": 49
+      },
+      "state:unresolved": {
+        "correct": 5,
+        "total": 6
+      }
+    }
+  }
+}

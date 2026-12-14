@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>销售日报 · 人工确认原型</title>
+<style>
+:root{color-scheme:light;font:16px/1.55 system-ui,sans-serif;color:#182433;background:#f7f8fa}
+*{box-sizing:border-box}
+body{max-width:72rem;margin:auto;padding:clamp(1rem,3vw,2.75rem)}
+h1{font-size:clamp(1.5rem,4vw,2rem);margin:.25rem 0}
+h2{font-size:1.15rem;margin-top:0}
+p,blockquote{margin:.35rem 0 .9rem}
+header{border-block-end:2px solid #364352;margin-bottom:1.25rem;padding-bottom:1rem}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+section{border:1px solid #8492a0;background:white;padding:1.1rem;min-width:0}
+section:last-child{grid-column:1/-1}
+label{font-weight:650}
+button,select{font:inherit;padding:.45em .8em;border:1px solid #526475;border-radius:4px;background:white;color:#182433}
+select{width:100%;margin:.35rem 0 .75rem}
+button{cursor:pointer}
+button:disabled{cursor:not-allowed;opacity:.55}
+button[aria-pressed="true"],#confirm:not(:disabled){background:#233951;color:white}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.muted{color:#526475;font-size:.9rem}
+blockquote{padding-left:.75rem;border-left:3px solid #7f91a4}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.35rem .75rem;margin:.75rem 0}
+dd{margin:0}
+output{display:block;margin-top:.65rem}
+@media(max-width:42rem){main{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<p class="muted">个人产品设计 · 低保真原型 · 全部为合成演示</p>
+<h1>拜访笔记 → 人工确认 → 日报视图</h1>
+<p>以一条有冲突的拜访记录演示审核。不生成真实日报、不调用模型、不接入 CRM、不保存数据。刷新会重置。</p>
+</header>
+
+<main>
+<section aria-labelledby="source-title">
+<h2 id="source-title">1. 来源 · S003</h2>
+<blockquote>合成客户 A03：采购说预算 ¥80,000，项目经理记录预算 ¥100,000，未确认哪个有效；2026-11-20 再会。暂不采购；采购状态：搁置。</blockquote>
+<p class="muted">来自预设合成记录；此页面显示的草稿是设计样例，不是在线模型的输出。</p>
+</section>
+
+<section aria-labelledby="confirm-title">
+<h2 id="confirm-title">2. 核对草稿</h2>
+<dl><dt>下次会议</dt><dd>2026-11-20</dd><dt>采购意向</dt><dd>暂不采购</dd><dt>采购状态</dt><dd>搁置</dd><dt>客户预算</dt><dd id="draft">冲突 · 两条候选未确认</dd></dl>
+<label for="decision">记录你核对后的决策</label>
+<select id="decision">
+  <option value="">请选择</option>
+  <option value="待核对（不发布金额）">无法确定，保留待核对</option>
+  <option value="人民币 80,000 元">已另行核对：采购的 80,000 元正确（模拟）</option>
+  <option value="人民币 100,000 元">已另行核对：项目经理的 100,000 元正确（模拟）</option>
+</select>
+<button id="confirm" disabled type="button">确认记录</button>
+<output id="feedback" aria-live="polite">尚未确认，不展示到确认日报。</output>
+</section>
+
+<section aria-labelledby="report-title">
+<h2 id="report-title">3. 日报视图</h2>
+<div class="actions" role="group" aria-label="角色视图">
+<button data-role="sales" aria-pressed="true" type="button">销售</button>
+<button data-role="manager" aria-pressed="false" type="button">主管</button>
+<button data-role="director" aria-pressed="false" type="button">总监</button>
+</div>
+<p id="report" aria-live="polite">未确认，无可展示的日报内容。</p>
+</section>
+</main>
+<script>
+"use strict";
+let confirmed = '';
+let role = 'sales';
+const menu = document.getElementById('decision');
+const approve = document.getElementById('confirm');
+const budget = document.getElementById('draft');
+const feedback = document.getElementById('feedback');
+const report = document.getElementById('report');
+const roles = [...document.querySelectorAll('[data-role]')];
+function render() {
+  roles.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.role === role)));
+  if (!confirmed) {
+    report.textContent = '未确认，无可展示的日报内容。';
+    return;
+  }
+  const awaiting = confirmed.startsWith('待核对');
+  const views = {
+    sales: '合成客户 A03 · 2026-11-20 再会；当前暂不采购；预算：' + confirmed,
+    manager: '搁置阶段 1 条确认记录。预算' + (awaiting ? '存在冲突，禁止汇总，负责人复核。' : '已人工确认；本视图重点是跟进日期，不把预算作收入。'),
+    director: '确认覆盖 1 / 1；' + (awaiting ? '有 1 条预算风险待核对，无可发布金额。' : '本例暂无待核对预算风险；不展示客户原笔记或预测收入。')
+  };
+  report.textContent = views[role];
+}
+menu.addEventListener('change', () => { approve.disabled = !menu.value; });
+approve.addEventListener('click', () => {
+  if (!menu.value) return;
+  confirmed = menu.value;
+  budget.textContent = confirmed;
+  feedback.textContent = confirmed.startsWith('待核对') ?
+    '已确认其他字段；金额保持待核对。当前页仅模拟记录冲突反馈。' :
+    '已人工确认；当前页仅模拟记录修订原因「核对来源」，未写入任何系统。';
+  render();
+});
+roles.forEach(button => button.addEventListener('click', () => {
+  role = button.dataset.role;
+  render();
+}));
+render();
+</script>
+</body>
+</html>
