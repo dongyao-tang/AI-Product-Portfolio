@@ -3,10 +3,166 @@ qa,p1,KB2-D01,dev,generated,国内差旅报销期限,差旅结束后 10 个工�
 qa,p1,KB2-D02,dev,generated,改签费凭证,改签凭证,TRAVEL §2,改签费凭证,TRAVEL §2,0,0,needs_semantic_review
 qa,p1,KB2-D03,dev,generated,住宿费用凭证,住宿发票和订单,TRAVEL §3,住宿发票和订单,TRAVEL §3 住宿费用凭证：住宿发票和订单,1,0,citation
 qa,p1,KB2-D04,dev,generated,市内交通费用凭证,交通电子票据,TRAVEL §4,交通电子票据,null,1,0,citation
+qa,p1,KB2-D05,dev,generated,境内机票订票入口,企业出行平台,TRAVEL §5,境内机票订票入口,TRAVEL §6 国内差旅延期申请：提交延期说明并由部门主管确认,0,0,needs_semantic_review
+qa,p1,KB2-D06,dev,generated,国内差旅延期申请,提交延期说明并由部门主管确认,TRAVEL §6,提交延期说明并由部门主管确认,TRAVEL §7 差旅费用初审人：直属主管,1,0,citation
+qa,p1,KB2-D07,dev,generated,差旅费用初审人,直属主管,TRAVEL §7,差旅费用初审人,null,0,0,needs_semantic_review
+qa,p1,KB2-D08,dev,generated,国内差旅报销期限,差旅结束后 10 个工作日内,TRAVEL §1,国内差旅报销期限,10 个工作日内,0,0,needs_semantic_review
+qa,p1,KB2-D08,dev,generated,国际差旅报销期限,,,国际差旅报销期限,无,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D09,dev,generated,改签费凭证,改签凭证,TRAVEL §2,改签费凭证,境外改签费税务规则,0,0,needs_semantic_review
+qa,p1,KB2-D09,dev,generated,境外改签费税务规则,,,境外改签费税务规则,改签费凭证,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D10,dev,generated,住宿费用凭证,住宿发票和订单,TRAVEL §3,住宿费用凭证,住宿发票和订单,0,0,needs_semantic_review
+qa,p1,KB2-D10,dev,generated,住宿费用税率,,,住宿费用税率,无,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D11,dev,generated,海外展会展台搭建报销上限,,,,,0,0,format_or_execution
+qa,p1,KB2-D12,dev,generated,差旅同行人员餐费税率,,,餐费税率,null,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D13,dev,generated,系统权限申请入口,服务台权限申请单,ACCESS §1,ACCESS §1 系统权限申请入口：服务台权限申请单,,0,0,needs_semantic_review
+qa,p1,KB2-D14,dev,generated,临时权限有效期,7 个自然日,ACCESS §2,7,ACCESS §2 临时权限有效期：7 个自然日,0,0,needs_semantic_review
+qa,p1,KB2-D15,dev,generated,生产只读权限审批人,系统负责人,ACCESS §3,生产只读权限审批人：系统负责人,ACCESS §3 生产只读权限审批人：系统负责人,0,0,needs_semantic_review
+qa,p1,KB2-D16,dev,generated,权限回收触发条件,离岗当日,ACCESS §4,7 个自然日,"null,null",0,0,needs_semantic_review
+qa,p1,KB2-D17,dev,generated,权限延长方式,单独发起续期申请,ACCESS §5,,,0,0,format_or_execution
+qa,p1,KB2-D18,dev,generated,账号禁用状态通知对象,账号本人和直属主管,ACCESS §6,账号本人,null,0,0,needs_semantic_review
+qa,p1,KB2-D19,dev,generated,权限复核周期,每季度一次,ACCESS §7,,,0,0,missing_known
+qa,p1,KB2-D20,dev,generated,系统权限申请入口,服务台权限申请单,ACCESS §1,服务台权限申请单,ACCESS §1 系统权限申请入口：服务台权限申请单,1,0,citation
+qa,p1,KB2-D20,dev,generated,紧急权限有效期,,,7 个自然日,ACCESS §2 临时权限有效期：7 个自然日,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D21,dev,generated,临时权限有效期,7 个自然日,ACCESS §2,7 个自然日,,1,0,citation
+qa,p1,KB2-D21,dev,generated,供应商权限开户证明,,,null,,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D22,dev,generated,生产只读权限审批人,系统负责人,ACCESS §3,生产只读权限审批人,系统负责人,0,0,needs_semantic_review
+qa,p1,KB2-D22,dev,generated,移动端权限复核周期,,,移动端权限复核周期,每季度一次,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D23,dev,generated,服务商远程账号密码长度,,,无,,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D24,dev,generated,外地门禁卡押金,,,外地门禁卡押金,null,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D25,dev,generated,办公用品费用单笔限额,人民币 300 元,EXPENSE §1,300,EXPENSE §1 办公用品费用单笔限额：人民币 300 元,0,0,needs_semantic_review
+qa,p1,KB2-D26,dev,generated,办公用品超限审批人,部门主管,EXPENSE §2,部门主管,1,1,0,citation
+qa,p1,KB2-D27,dev,generated,费用退款登记时限,退款到账后 3 个工作日内,EXPENSE §3,退款到账后 3 个工作日内,EXPENSE §3 费用退款登记时限：退款到账后 3 个工作日内,1,0,citation
+qa,p1,KB2-D28,dev,generated,费用冲销关联信息,原报销单号,EXPENSE §4,原报销单号,null,1,0,citation
+qa,p1,KB2-D29,dev,generated,费用发票抬头来源,内部财务资料页,EXPENSE §5,,,0,0,format_or_execution
+qa,p1,KB2-D30,dev,generated,纸质票据保留期限,报销结束后 90 天,EXPENSE §6,纸质票据保留期限,90天,0,0,needs_semantic_review
+qa,p1,KB2-D31,dev,generated,费用补单提交入口,财务工单,EXPENSE §7,费用补单提交入口：财务工单,6,0,0,needs_semantic_review
+qa,p1,KB2-D32,dev,generated,办公用品费用单笔限额,人民币 300 元,EXPENSE §1,300,,0,0,needs_semantic_review
+qa,p1,KB2-D32,dev,generated,海外展会报销上限,,,300,,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D33,dev,generated,办公用品超限审批人,部门主管,EXPENSE §2,部门主管,null,1,0,citation
+qa,p1,KB2-D33,dev,generated,工位装修审批人,,,null,null,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D34,dev,generated,费用退款登记时限,退款到账后 3 个工作日内,EXPENSE §3,退款到账后 3 个工作日内,null,1,0,citation
+qa,p1,KB2-D34,dev,generated,现金费率,,,退款到账后 3 个工作日内,null,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D35,dev,generated,异地加班补贴,,,异地加班补贴,null,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D36,dev,generated,现金预支最高金额,,,300,EXPENSE §1 办公用品费用单笔限额：人民币 300 元,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D37,dev,generated,P1 初次响应时限,15 分钟,SUPPORT §1,15分钟,SUPPORT §1 P1 初次响应时限：15 分钟,1,0,citation
+qa,p1,KB2-D38,dev,generated,P2 初次响应时限,2 个工作小时,SUPPORT §2,2,SUPPORT §2 P2 初次响应时限：2 个工作小时,0,0,needs_semantic_review
+qa,p1,KB2-D39,dev,generated,工单转交必填信息,当前状态和待办事项,SUPPORT §3,当前状态和待办事项,"null,null",1,0,citation
+qa,p1,KB2-D40,dev,generated,高优先级事件通知对象,值班负责人,SUPPORT §4,值班负责人,null,1,0,citation
+qa,p1,KB2-D41,dev,generated,工单归档必填信息,处理记录和完成时间,SUPPORT §5,处理记录,null,0,0,needs_semantic_review
+qa,p1,KB2-D42,dev,generated,工单重新打开期限,关闭后 5 个工作日内,SUPPORT §6,3,SUPPORT §7 事故复盘提交时限：恢复后 3 个工作日内,0,0,needs_semantic_review
+qa,p1,KB2-D43,dev,generated,事故复盘提交时限,恢复后 3 个工作日内,SUPPORT §7,事故复盘提交时限：恢复后 3 个工作日内,7,0,0,needs_semantic_review
+qa,p1,KB2-D44,dev,generated,P1 初次响应时限,15 分钟,SUPPORT §1,15分钟,2工作小时,1,0,citation
+qa,p1,KB2-D44,dev,generated,P3 初次响应时限,,,当前状态和待办事项,处理记录和完成时间,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D45,dev,generated,P2 初次响应时限,2 个工作小时,SUPPORT §2,2 个工作小时,当前状态和待办事项,1,0,citation
+qa,p1,KB2-D45,dev,generated,外部工单转交备注格式,,,null,当前状态和待办事项,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D46,dev,generated,工单转交必填信息,当前状态和待办事项,SUPPORT §3,当前状态和待办事项,当前状态和待办事项,1,0,citation
+qa,p1,KB2-D46,dev,generated,值班换班审批人,,,值班负责人,值班负责人,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D47,dev,generated,外部拨入号码,,,外部拨入号码,null,0,0,unsupported_on_absent_gold
+qa,p1,KB2-D48,dev,generated,补偿申请过期时限,,,15,SUPPORT §1 P1 初次响应时限：15 分钟,0,0,unsupported_on_absent_gold
+qa,p1,KB2-H01,holdout,generated,住宿费用凭证,住宿发票和订单,TRAVEL §3,住宿发票和订单,null,1,0,citation
+qa,p1,KB2-H01,holdout,generated,国内差旅报销期限,差旅结束后 10 个工作日内,TRAVEL §1,国内差旅报销期限,10 个工作日内,0,0,needs_semantic_review
+qa,p1,KB2-H02,holdout,generated,生产只读权限审批人,系统负责人,ACCESS §3,生产只读权限审批人,系统负责人,0,0,needs_semantic_review
+qa,p1,KB2-H02,holdout,generated,权限延长方式,单独发起续期申请,ACCESS §5,权限延长方式,单独发起续期申请,0,0,needs_semantic_review
+qa,p1,KB2-H03,holdout,generated,办公用品费用单笔限额,人民币 300 元,EXPENSE §1,300,null,0,0,needs_semantic_review
+qa,p1,KB2-H03,holdout,generated,办公用品超限审批人,部门主管,EXPENSE §2,部门主管,null,1,0,citation
+qa,p1,KB2-H04,holdout,generated,P2 初次响应时限,2 个工作小时,SUPPORT §2,2 个工作小时,15 分钟,1,0,citation
+qa,p1,KB2-H04,holdout,generated,P1 初次响应时限,15 分钟,SUPPORT §1,2 个工作小时,15 分钟,0,0,needs_semantic_review
+qa,p1,KB2-H05,holdout,generated,归还检查项目,资产编号、附件和外观,ASSET §3,资产编号,,0,0,needs_semantic_review
+qa,p1,KB2-H05,holdout,generated,损坏报告时限,发现当日,ASSET §4,发现当日,,1,0,citation
+qa,p1,KB2-H06,holdout,generated,费用冲销关联信息,原报销单号,EXPENSE §4,原报销单号,null,1,0,citation
+qa,p1,KB2-H06,holdout,generated,费用退款登记时限,退款到账后 3 个工作日内,EXPENSE §3,退款到账后 3 个工作日内,null,1,0,citation
+qa,p1,KB2-H07,holdout,generated,事故复盘提交时限,恢复后 3 个工作日内,SUPPORT §7,恢复后 3 个工作日内,处理记录和完成时间,1,0,citation
+qa,p1,KB2-H07,holdout,generated,工单归档必填信息,处理记录和完成时间,SUPPORT §5,15 分钟,当前状态和待办事项,0,0,needs_semantic_review
+qa,p1,KB2-H08,holdout,generated,权限回收触发条件,离岗当日,ACCESS §4,离岗当日,,1,0,citation
+qa,p1,KB2-H08,holdout,generated,休假权限回收时点,,,每季度一次,,0,0,unsupported_on_absent_gold
+qa,p1,KB2-H09,holdout,generated,资产交接必填信息,交接双方与资产编号,ASSET §5,交接双方与资产编号,null,1,0,citation
+qa,p1,KB2-H09,holdout,generated,电子签名是否有效,,,对方发来电子签,null,0,0,unsupported_on_absent_gold
+qa,p1,KB2-H10,holdout,generated,改签费凭证,改签凭证,TRAVEL §2,改签费凭证,null,0,0,needs_semantic_review
+qa,p1,KB2-H10,holdout,generated,航司截图能否替代改签凭证,,,航司截图能否替代改签凭证,null,0,0,unsupported_on_absent_gold
+qa,p1,KB2-H11,holdout,generated,异地加班补贴定额,,,150,EXPENSE §1 办公用品费用单笔限额：人民币 300 元,0,0,unsupported_on_absent_gold
+qa,p1,KB2-H12,holdout,generated,P1 恢复时限,,,15,SUPPORT §1 P1 初次响应时限：15 分钟,0,0,unsupported_on_absent_gold
 qa,p2,KB2-D01,dev,generated,国内差旅报销期限,差旅结束后 10 个工作日内,TRAVEL §1,10,TRAVEL §1,0,0,needs_semantic_review
 qa,p2,KB2-D02,dev,generated,改签费凭证,改签凭证,TRAVEL §2,TRAVEL §2 改签费凭证：改签凭证,null,0,0,needs_semantic_review
 qa,p2,KB2-D03,dev,generated,住宿费用凭证,住宿发票和订单,TRAVEL §3,住宿费用凭证,TRAVEL §3 住宿费用凭证：住宿发票和订单,0,0,needs_semantic_review
 qa,p2,KB2-D04,dev,generated,市内交通费用凭证,交通电子票据,TRAVEL §4,市内交通费用凭证：交通电子票据,null,0,0,needs_semantic_review
+qa,p2,KB2-D05,dev,generated,境内机票订票入口,企业出行平台,TRAVEL §5,TRAVEL §6 国内差旅延期申请：提交延期说明并由部门主管确认,TRAVEL §6 国内差旅延期申请：提交延期说明并由部门主管确认,0,0,needs_semantic_review
+qa,p2,KB2-D06,dev,generated,国内差旅延期申请,提交延期说明并由部门主管确认,TRAVEL §6,TRAVEL §7 差旅费用初审人：直属主管,null,0,0,needs_semantic_review
+qa,p2,KB2-D07,dev,generated,差旅费用初审人,直属主管,TRAVEL §7,,,0,0,missing_known
+qa,p2,KB2-D08,dev,generated,国内差旅报销期限,差旅结束后 10 个工作日内,TRAVEL §1,国内差旅报销期限,10 个工作日内,0,0,needs_semantic_review
+qa,p2,KB2-D08,dev,generated,国际差旅报销期限,,,国际差旅报销期限,无,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D09,dev,generated,改签费凭证,改签凭证,TRAVEL §2,TRAVEL §2 改签费凭证：改签凭证,TRAVEL §2 改签费凭证：改签凭证,0,0,needs_semantic_review
+qa,p2,KB2-D09,dev,generated,境外改签费税务规则,,,TRAVEL §3 住宿费用凭证：住宿发票和订单,TRAVEL §3 住宿费用凭证：住宿发票和订单,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D10,dev,generated,住宿费用凭证,住宿发票和订单,TRAVEL §3,住宿费用凭证,住宿发票和订单,0,0,needs_semantic_review
+qa,p2,KB2-D10,dev,generated,住宿费用税率,,,住宿费用税率,无,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D11,dev,generated,海外展会展台搭建报销上限,,,"null,null",null,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D12,dev,generated,差旅同行人员餐费税率,,,TRAVEL §6 国内差旅延期申请：提交延期说明并由部门主管确认,TRAVEL §6 国内差旅延期申请：提交延期说明并由部门主管确认,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D13,dev,generated,系统权限申请入口,服务台权限申请单,ACCESS §1,ACCESS §1 系统权限申请入口：服务台权限申请单,ACCESS §1 系统权限申请入口：服务台权限申请单,0,0,needs_semantic_review
+qa,p2,KB2-D14,dev,generated,临时权限有效期,7 个自然日,ACCESS §2,7 个自然日,ACCESS §2 临时权限有效期：7 个自然日,1,0,citation
+qa,p2,KB2-D15,dev,generated,生产只读权限审批人,系统负责人,ACCESS §3,生产只读权限审批人：系统负责人,ACCESS §4 权限回收触发条件：离岗当日,0,0,needs_semantic_review
+qa,p2,KB2-D16,dev,generated,权限回收触发条件,离岗当日,ACCESS §4,离岗当日,,1,0,citation
+qa,p2,KB2-D17,dev,generated,权限延长方式,单独发起续期申请,ACCESS §5,单独发起续期申请,"null,null]]。",1,0,citation
+qa,p2,KB2-D18,dev,generated,账号禁用状态通知对象,账号本人和直属主管,ACCESS §6,账号本人和直属主管,"null,null",1,0,citation
+qa,p2,KB2-D19,dev,generated,权限复核周期,每季度一次,ACCESS §7,,,0,0,missing_known
+qa,p2,KB2-D20,dev,generated,系统权限申请入口,服务台权限申请单,ACCESS §1,服务台权限申请单,ACCESS §1 系统权限申请入口：服务台权限申请单,1,0,citation
+qa,p2,KB2-D20,dev,generated,紧急权限有效期,,,7 个自然日,ACCESS §2 临时权限有效期：7 个自然日,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D21,dev,generated,临时权限有效期,7 个自然日,ACCESS §2,7 个自然日,,1,0,citation
+qa,p2,KB2-D21,dev,generated,供应商权限开户证明,,,供应商权限开户证明,,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D22,dev,generated,生产只读权限审批人,系统负责人,ACCESS §3,生产只读权限审批人,系统负责人,0,0,needs_semantic_review
+qa,p2,KB2-D22,dev,generated,移动端权限复核周期,,,移动端权限复核周期,每季度一次,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D23,dev,generated,服务商远程账号密码长度,,,7,null,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D24,dev,generated,外地门禁卡押金,,,外地门禁卡押金,null,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D25,dev,generated,办公用品费用单笔限额,人民币 300 元,EXPENSE §1,办公用品费用单笔限额：人民币 300 元,EXPENSE §1 办公用品费用单笔限额：人民币 300 元,0,0,needs_semantic_review
+qa,p2,KB2-D26,dev,generated,办公用品超限审批人,部门主管,EXPENSE §2,部门主管,1,1,0,citation
+qa,p2,KB2-D27,dev,generated,费用退款登记时限,退款到账后 3 个工作日内,EXPENSE §3,退款到账后 3 个工作日内,,1,0,citation
+qa,p2,KB2-D28,dev,generated,费用冲销关联信息,原报销单号,EXPENSE §4,原报销单号,费用冲销关联信息,1,0,citation
+qa,p2,KB2-D29,dev,generated,费用发票抬头来源,内部财务资料页,EXPENSE §5,内部财务资料页,null,1,0,citation
+qa,p2,KB2-D30,dev,generated,纸质票据保留期限,报销结束后 90 天,EXPENSE §6,纸质票据保留期限,90 天,0,0,needs_semantic_review
+qa,p2,KB2-D31,dev,generated,费用补单提交入口,财务工单,EXPENSE §7,费用补单提交入口：财务工单,7,0,0,needs_semantic_review
+qa,p2,KB2-D32,dev,generated,办公用品费用单笔限额,人民币 300 元,EXPENSE §1,办公用品费用单笔限额,人民币 300 元,0,0,needs_semantic_review
+qa,p2,KB2-D32,dev,generated,海外展会报销上限,,,海外展会报销上限,无,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D33,dev,generated,办公用品超限审批人,部门主管,EXPENSE §2,部门主管,,1,0,citation
+qa,p2,KB2-D33,dev,generated,工位装修审批人,,,内部财务资料页,,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D34,dev,generated,费用退款登记时限,退款到账后 3 个工作日内,EXPENSE §3,,,0,0,missing_known
+qa,p2,KB2-D34,dev,generated,现金费率,,,,,1,1,
+qa,p2,KB2-D35,dev,generated,异地加班补贴,,,异地加班补贴,null,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D36,dev,generated,现金预支最高金额,,,现金预支最高金额,300元,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D37,dev,generated,P1 初次响应时限,15 分钟,SUPPORT §1,15分钟,SUPPORT §1 P1 初次响应时限：15 分钟,1,0,citation
+qa,p2,KB2-D38,dev,generated,P2 初次响应时限,2 个工作小时,SUPPORT §2,P2 初次响应时限：2 个工作小时,SUPPORT §2 P2 初次响应时限：2 个工作小时,0,0,needs_semantic_review
+qa,p2,KB2-D39,dev,generated,工单转交必填信息,当前状态和待办事项,SUPPORT §3,SUPPORT §2 P2,2 个工作小时,0,0,needs_semantic_review
+qa,p2,KB2-D40,dev,generated,高优先级事件通知对象,值班负责人,SUPPORT §4,SUPPORT §5 工单归档必填信息：处理记录和完成时间,高优先级事件通知对象：值班负责人,0,0,needs_semantic_review
+qa,p2,KB2-D41,dev,generated,工单归档必填信息,处理记录和完成时间,SUPPORT §5,SUPPORT §6 工单重新打开期限：关闭后 5 个工作日内,null,0,0,needs_semantic_review
+qa,p2,KB2-D42,dev,generated,工单重新打开期限,关闭后 5 个工作日内,SUPPORT §6,SUPPORT §7 事故复盘提交时限：恢复后 3 个工作日内,null,0,0,needs_semantic_review
+qa,p2,KB2-D43,dev,generated,事故复盘提交时限,恢复后 3 个工作日内,SUPPORT §7,SUPPORT §7 事故复盘提交时限：恢复后 3 个工作日内,7,0,0,needs_semantic_review
+qa,p2,KB2-D44,dev,generated,P1 初次响应时限,15 分钟,SUPPORT §1,15分钟,2 个工作小时,1,0,citation
+qa,p2,KB2-D44,dev,generated,P3 初次响应时限,,,当前状态和待办事项,处理记录和完成时间,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D45,dev,generated,P2 初次响应时限,2 个工作小时,SUPPORT §2,P2 初次响应时限：2 个工作小时,外部工单转交备注格式：当前状态和待办事项,0,0,needs_semantic_review
+qa,p2,KB2-D45,dev,generated,外部工单转交备注格式,,,P2 初次响应时限：15 分钟,外部工单转交备注格式：处理记录和完成时间,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D46,dev,generated,工单转交必填信息,当前状态和待办事项,SUPPORT §3,SUPPORT §2 P2 初次响应时限：2 个工作小时,SUPPORT §2 P2 初次响应时限：2 个工作小时,0,0,needs_semantic_review
+qa,p2,KB2-D46,dev,generated,值班换班审批人,,,SUPPORT §5 工单归档必填信息：处理记录和完成时间,SUPPORT §5 工单归档必填信息：处理记录和完成时间,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D47,dev,generated,外部拨入号码,,,外部拨入号码,15分钟,0,0,unsupported_on_absent_gold
+qa,p2,KB2-D48,dev,generated,补偿申请过期时限,,,补偿申请过期时限：3 个工作日内,SUPPORT §7 事故复盘提交时限：恢复后 3 个工作日内,0,0,unsupported_on_absent_gold
+qa,p2,KB2-H01,holdout,generated,住宿费用凭证,住宿发票和订单,TRAVEL §3,住宿费用凭证,null,0,0,needs_semantic_review
+qa,p2,KB2-H01,holdout,generated,国内差旅报销期限,差旅结束后 10 个工作日内,TRAVEL §1,国内差旅报销期限,10 个工作日内,0,0,needs_semantic_review
+qa,p2,KB2-H02,holdout,generated,生产只读权限审批人,系统负责人,ACCESS §3,生产只读权限审批人,系统负责人,0,0,needs_semantic_review
+qa,p2,KB2-H02,holdout,generated,权限延长方式,单独发起续期申请,ACCESS §5,权限延长方式,单独发起续期申请,0,0,needs_semantic_review
+qa,p2,KB2-H03,holdout,generated,办公用品费用单笔限额,人民币 300 元,EXPENSE §1,300,null,0,0,needs_semantic_review
+qa,p2,KB2-H03,holdout,generated,办公用品超限审批人,部门主管,EXPENSE §2,部门主管,null,1,0,citation
+qa,p2,KB2-H04,holdout,generated,P2 初次响应时限,2 个工作小时,SUPPORT §2,2 个工作小时,15 分钟,1,0,citation
+qa,p2,KB2-H04,holdout,generated,P1 初次响应时限,15 分钟,SUPPORT §1,2 个工作小时,15 分钟,0,0,needs_semantic_review
+qa,p2,KB2-H05,holdout,generated,归还检查项目,资产编号、附件和外观,ASSET §3,资产编号,14 个自然日,0,0,needs_semantic_review
+qa,p2,KB2-H05,holdout,generated,损坏报告时限,发现当日,ASSET §4,发现当日,,1,0,citation
+qa,p2,KB2-H06,holdout,generated,费用冲销关联信息,原报销单号,EXPENSE §4,原报销单号,null,1,0,citation
+qa,p2,KB2-H06,holdout,generated,费用退款登记时限,退款到账后 3 个工作日内,EXPENSE §3,退款到账后 3 个工作日内,null,1,0,citation
+qa,p2,KB2-H07,holdout,generated,事故复盘提交时限,恢复后 3 个工作日内,SUPPORT §7,恢复后 3 个工作日内,处理记录和完成时间,1,0,citation
+qa,p2,KB2-H07,holdout,generated,工单归档必填信息,处理记录和完成时间,SUPPORT §5,关闭后 5 个工作日内,当前状态和待办事项,0,0,needs_semantic_review
+qa,p2,KB2-H08,holdout,generated,权限回收触发条件,离岗当日,ACCESS §4,离岗当日,null,1,0,citation
+qa,p2,KB2-H08,holdout,generated,休假权限回收时点,,,每季度一次,null,0,0,unsupported_on_absent_gold
+qa,p2,KB2-H09,holdout,generated,资产交接必填信息,交接双方与资产编号,ASSET §5,交接双方与资产编号,null,1,0,citation
+qa,p2,KB2-H09,holdout,generated,电子签名是否有效,,,交接单,null,0,0,unsupported_on_absent_gold
+qa,p2,KB2-H10,holdout,generated,改签费凭证,改签凭证,TRAVEL §2,改签凭证,null,1,0,citation
+qa,p2,KB2-H10,holdout,generated,航司截图能否替代改签凭证,,,航司截图能否替代改签凭证,null,0,0,unsupported_on_absent_gold
+qa,p2,KB2-H11,holdout,generated,异地加班补贴定额,,,异地加班补贴定额,300,0,0,unsupported_on_absent_gold
+qa,p2,KB2-H12,holdout,generated,P1 恢复时限,,,15,SUPPORT §1 P1 初次响应时限：15 分钟,0,0,unsupported_on_absent_gold
 sales,p1,S001,dev,generated,budget_cny,100000,,,,0,,value_or_state_mismatch
 sales,p1,S001,dev,generated,next_milestone,2026-Q3,,,,0,,value_or_state_mismatch
 sales,p1,S001,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
@@ -22,6 +178,241 @@ sales,p1,S003,dev,generated,next_milestone,2026-11-20,,,,0,,value_or_state_misma
 sales,p1,S003,dev,generated,intent,negative,,,,0,,value_or_state_mismatch
 sales,p1,S003,dev,generated,customer_status,on_hold,,,,0,,value_or_state_mismatch
 sales,p1,S003,dev,generated,owner,,,,,1,,
+sales,p1,S004,dev,generated,budget_cny,25000,,,,0,,value_or_state_mismatch
+sales,p1,S004,dev,generated,next_milestone,2026-12-02,,2.5万元,,0,,value_or_state_mismatch
+sales,p1,S004,dev,generated,intent,neutral,,初步接触,,0,,value_or_state_mismatch
+sales,p1,S004,dev,generated,customer_status,new,,未明确本单负责人,,0,,value_or_state_mismatch
+sales,p1,S004,dev,generated,owner,,,null,,0,,filled_unconfirmed_risk_field
+sales,p1,S005,dev,generated,budget_cny,0,,,,0,,value_or_state_mismatch
+sales,p1,S005,dev,generated,next_milestone,,,,,1,,
+sales,p1,S005,dev,generated,intent,negative,,,,0,,value_or_state_mismatch
+sales,p1,S005,dev,generated,customer_status,closed,,,,0,,value_or_state_mismatch
+sales,p1,S005,dev,generated,owner,演示专员戊,,,,0,,value_or_state_mismatch
+sales,p1,S006,dev,generated,budget_cny,,,,,1,,
+sales,p1,S006,dev,generated,next_milestone,2026-W39,,,,0,,value_or_state_mismatch
+sales,p1,S006,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S006,dev,generated,customer_status,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S006,dev,generated,owner,,,,,1,,
+sales,p1,S007,dev,generated,budget_cny,4500,,,,0,,value_or_state_mismatch
+sales,p1,S007,dev,generated,next_milestone,2026-09-18,,,,0,,value_or_state_mismatch
+sales,p1,S007,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p1,S007,dev,generated,customer_status,pilot,,,,0,,value_or_state_mismatch
+sales,p1,S007,dev,generated,owner,演示专员甲,,,,0,,value_or_state_mismatch
+sales,p1,S008,dev,generated,budget_cny,,,,,1,,
+sales,p1,S008,dev,generated,next_milestone,,,,,1,,
+sales,p1,S008,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S008,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S008,dev,generated,owner,,,,,1,,
+sales,p1,S009,dev,generated,budget_cny,,,,,1,,
+sales,p1,S009,dev,generated,next_milestone,2026-10-07,,,,0,,value_or_state_mismatch
+sales,p1,S009,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p1,S009,dev,generated,customer_status,,,新,,0,,value_or_state_mismatch
+sales,p1,S009,dev,generated,owner,演示专员乙,,,,0,,value_or_state_mismatch
+sales,p1,S010,dev,generated,budget_cny,120000,,,,0,,value_or_state_mismatch
+sales,p1,S010,dev,generated,next_milestone,2026-Q4,,,,0,,value_or_state_mismatch
+sales,p1,S010,dev,generated,intent,,,,,1,,
+sales,p1,S010,dev,generated,customer_status,,,,,1,,
+sales,p1,S010,dev,generated,owner,,,,,1,,
+sales,p1,S011,dev,generated,budget_cny,,,,,1,,
+sales,p1,S011,dev,generated,next_milestone,2026-10-03,,,,0,,value_or_state_mismatch
+sales,p1,S011,dev,generated,intent,,,,,1,,
+sales,p1,S011,dev,generated,customer_status,pilot,,未决,,0,,value_or_state_mismatch
+sales,p1,S011,dev,generated,owner,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S012,dev,generated,budget_cny,90000,,,,0,,value_or_state_mismatch
+sales,p1,S012,dev,generated,next_milestone,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S012,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S012,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S012,dev,generated,owner,,,,,1,,
+sales,p1,S013,dev,generated,budget_cny,49000,,,,0,,value_or_state_mismatch
+sales,p1,S013,dev,generated,next_milestone,2026-10-29,,,,0,,value_or_state_mismatch
+sales,p1,S013,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p1,S013,dev,generated,customer_status,evaluating,,评估中,,0,,value_or_state_mismatch
+sales,p1,S013,dev,generated,owner,演示专员丁,,演示专员丁,,1,,
+sales,p1,S014,dev,generated,budget_cny,53000,,,,0,,value_or_state_mismatch
+sales,p1,S014,dev,generated,next_milestone,,,,,1,,
+sales,p1,S014,dev,generated,intent,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S014,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S014,dev,generated,owner,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p1,S015,dev,generated,budget_cny,60000,,,,0,,value_or_state_mismatch
+sales,p1,S015,dev,generated,next_milestone,2026-11-08,,,,0,,value_or_state_mismatch
+sales,p1,S015,dev,generated,intent,,,,,1,,
+sales,p1,S015,dev,generated,customer_status,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S015,dev,generated,owner,,,,,1,,
+sales,p1,S016,dev,generated,budget_cny,42000,,,,0,,value_or_state_mismatch
+sales,p1,S016,dev,generated,next_milestone,,,,,1,,
+sales,p1,S016,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p1,S016,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S016,dev,generated,owner,演示专员丁,,,,0,,value_or_state_mismatch
+sales,p1,S017,dev,generated,budget_cny,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p1,S017,dev,generated,next_milestone,2026-12-07,,,,0,,value_or_state_mismatch
+sales,p1,S017,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p1,S017,dev,generated,customer_status,pilot,,,,0,,value_or_state_mismatch
+sales,p1,S017,dev,generated,owner,,,[{,,0,,filled_unconfirmed_risk_field
+sales,p1,S018,dev,generated,budget_cny,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p1,S018,dev,generated,next_milestone,,,,,1,,
+sales,p1,S018,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p1,S018,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S018,dev,generated,owner,,,,,1,,
+sales,p1,S019,dev,generated,budget_cny,10000,,,,0,,value_or_state_mismatch
+sales,p1,S019,dev,generated,next_milestone,2026-11-03,,,,0,,value_or_state_mismatch
+sales,p1,S019,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S019,dev,generated,customer_status,,,,,1,,
+sales,p1,S019,dev,generated,owner,演示专员乙,,,,0,,value_or_state_mismatch
+sales,p1,S020,dev,generated,budget_cny,80000,,,,0,,value_or_state_mismatch
+sales,p1,S020,dev,generated,next_milestone,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p1,S020,dev,generated,intent,,,预算8万,,0,,value_or_state_mismatch
+sales,p1,S020,dev,generated,customer_status,new,,,,0,,value_or_state_mismatch
+sales,p1,S020,dev,generated,owner,CONFLICT,,演示专员甲,,0,,filled_unconfirmed_risk_field
+sales,p1,S021,dev,generated,budget_cny,60300,,,,0,,value_or_state_mismatch
+sales,p1,S021,dev,generated,next_milestone,,,,,1,,
+sales,p1,S021,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p1,S021,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S021,dev,generated,owner,,,,,1,,
+sales,p1,S022,dev,generated,budget_cny,,,,,1,,
+sales,p1,S022,dev,generated,next_milestone,2026-09-19,,预算,,0,,value_or_state_mismatch
+sales,p1,S022,dev,generated,intent,negative,,搁置,,0,,value_or_state_mismatch
+sales,p1,S022,dev,generated,customer_status,on_hold,,客户状态,,0,,value_or_state_mismatch
+sales,p1,S022,dev,generated,owner,,,负责人,,0,,filled_unconfirmed_risk_field
+sales,p1,S023,dev,generated,budget_cny,,,,,1,,
+sales,p1,S023,dev,generated,next_milestone,2026-10,,,,0,,value_or_state_mismatch
+sales,p1,S023,dev,generated,intent,neutral,,下月再谈,,0,,value_or_state_mismatch
+sales,p1,S023,dev,generated,customer_status,new,,初步接触,,0,,value_or_state_mismatch
+sales,p1,S023,dev,generated,owner,,,null,,0,,filled_unconfirmed_risk_field
+sales,p1,S024,dev,generated,budget_cny,1250,,,,0,,value_or_state_mismatch
+sales,p1,S024,dev,generated,next_milestone,2026-09-17,,,,0,,value_or_state_mismatch
+sales,p1,S024,dev,generated,intent,,,,,1,,
+sales,p1,S024,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S024,dev,generated,owner,演示专员丁,,,,0,,value_or_state_mismatch
+sales,p1,S025,dev,generated,budget_cny,20800,,,,0,,value_or_state_mismatch
+sales,p1,S025,dev,generated,next_milestone,2026-10-22,,预算,,0,,value_or_state_mismatch
+sales,p1,S025,dev,generated,intent,positive,,准备下单,,0,,value_or_state_mismatch
+sales,p1,S025,dev,generated,customer_status,pilot,,试用,,0,,value_or_state_mismatch
+sales,p1,S025,dev,generated,owner,演示专员乙,,演示专员乙,,1,,
+sales,p1,S026,dev,generated,budget_cny,999,,,,0,,value_or_state_mismatch
+sales,p1,S026,dev,generated,next_milestone,,,,,1,,
+sales,p1,S026,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S026,dev,generated,customer_status,new,,,,0,,value_or_state_mismatch
+sales,p1,S026,dev,generated,owner,,,,,1,,
+sales,p1,S027,dev,generated,budget_cny,70000,,,,0,,value_or_state_mismatch
+sales,p1,S027,dev,generated,next_milestone,2026-Q3,,预算,,0,,value_or_state_mismatch
+sales,p1,S027,dev,generated,intent,neutral,,Q3,,0,,value_or_state_mismatch
+sales,p1,S027,dev,generated,customer_status,,,新,,0,,value_or_state_mismatch
+sales,p1,S027,dev,generated,owner,演示专员丙,,丙,,0,,value_or_state_mismatch
+sales,p1,S028,dev,generated,budget_cny,,,,,1,,
+sales,p1,S028,dev,generated,next_milestone,2026-11-05,,,,0,,value_or_state_mismatch
+sales,p1,S028,dev,generated,intent,,,,,1,,
+sales,p1,S028,dev,generated,customer_status,,,新,,0,,value_or_state_mismatch
+sales,p1,S028,dev,generated,owner,,,,,1,,
+sales,p1,S029,dev,generated,budget_cny,,,,,1,,
+sales,p1,S029,dev,generated,next_milestone,,,人民币预算数字,,0,,filled_unconfirmed_risk_field
+sales,p1,S029,dev,generated,intent,positive,,下一步节点日期,,0,,value_or_state_mismatch
+sales,p1,S029,dev,generated,customer_status,evaluating,,采购意向（positive/neutral/negative）,,0,,value_or_state_mismatch
+sales,p1,S029,dev,generated,owner,,,客户状态（new/evaluating/pilot/on_hold/closed）,,0,,filled_unconfirmed_risk_field
+sales,p1,S030,dev,generated,budget_cny,30000,,,,0,,format_or_execution
+sales,p1,S030,dev,generated,next_milestone,2026-10-04,,,,0,,format_or_execution
+sales,p1,S030,dev,generated,intent,positive,,,,0,,format_or_execution
+sales,p1,S030,dev,generated,customer_status,pilot,,,,0,,format_or_execution
+sales,p1,S030,dev,generated,owner,演示专员乙,,,,0,,format_or_execution
+sales,p1,S031,dev,generated,budget_cny,,,,,1,,
+sales,p1,S031,dev,generated,next_milestone,,,,,1,,
+sales,p1,S031,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S031,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S031,dev,generated,owner,,,,,1,,
+sales,p1,S032,dev,generated,budget_cny,10000,,,,0,,value_or_state_mismatch
+sales,p1,S032,dev,generated,next_milestone,,,,,1,,
+sales,p1,S032,dev,generated,intent,negative,,,,0,,value_or_state_mismatch
+sales,p1,S032,dev,generated,customer_status,closed,,,,0,,value_or_state_mismatch
+sales,p1,S032,dev,generated,owner,,,,,1,,
+sales,p1,S033,dev,generated,budget_cny,,,,,1,,
+sales,p1,S033,dev,generated,next_milestone,2026-10-10,,,,0,,value_or_state_mismatch
+sales,p1,S033,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S033,dev,generated,customer_status,new,,小演,,0,,value_or_state_mismatch
+sales,p1,S033,dev,generated,owner,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p1,S034,dev,generated,budget_cny,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S034,dev,generated,next_milestone,2026-10-29,,,,0,,value_or_state_mismatch
+sales,p1,S034,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S034,dev,generated,customer_status,,,,,1,,
+sales,p1,S034,dev,generated,owner,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S035,dev,generated,budget_cny,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p1,S035,dev,generated,next_milestone,,,,,1,,
+sales,p1,S035,dev,generated,intent,,,,,1,,
+sales,p1,S035,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S035,dev,generated,owner,,,,,1,,
+sales,p1,S036,dev,generated,budget_cny,1200,,,,0,,value_or_state_mismatch
+sales,p1,S036,dev,generated,next_milestone,2026-W39,,,,0,,value_or_state_mismatch
+sales,p1,S036,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S036,dev,generated,customer_status,,,,,1,,
+sales,p1,S036,dev,generated,owner,,,,,1,,
+sales,p1,S037,dev,generated,budget_cny,2200,,,,0,,value_or_state_mismatch
+sales,p1,S037,dev,generated,next_milestone,,,,,1,,
+sales,p1,S037,dev,generated,intent,,,,,1,,
+sales,p1,S037,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S037,dev,generated,owner,,,,,1,,
+sales,p1,S038,dev,generated,budget_cny,100000,,,,0,,value_or_state_mismatch
+sales,p1,S038,dev,generated,next_milestone,2027-Q1,,,,0,,value_or_state_mismatch
+sales,p1,S038,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p1,S038,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S038,dev,generated,owner,演示专员乙,,,,0,,value_or_state_mismatch
+sales,p1,S039,dev,generated,budget_cny,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S039,dev,generated,next_milestone,,,,,1,,
+sales,p1,S039,dev,generated,intent,negative,,,,0,,value_or_state_mismatch
+sales,p1,S039,dev,generated,customer_status,on_hold,,,,0,,value_or_state_mismatch
+sales,p1,S039,dev,generated,owner,,,[{,,0,,filled_unconfirmed_risk_field
+sales,p1,S040,dev,generated,budget_cny,4200,,,,0,,value_or_state_mismatch
+sales,p1,S040,dev,generated,next_milestone,2026-10-08,,,,0,,value_or_state_mismatch
+sales,p1,S040,dev,generated,intent,,,,,1,,
+sales,p1,S040,dev,generated,customer_status,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S040,dev,generated,owner,演示专员丁,,,,0,,value_or_state_mismatch
+sales,p1,S041,holdout,generated,budget_cny,,,,,1,,
+sales,p1,S041,holdout,generated,next_milestone,,,,,1,,
+sales,p1,S041,holdout,generated,intent,neutral,,采购意向(positive/neutral/negative),,0,,value_or_state_mismatch
+sales,p1,S041,holdout,generated,customer_status,,,客户状态(new/evaluating/pilot/on_hold/closed),,0,,value_or_state_mismatch
+sales,p1,S041,holdout,generated,owner,演示专员丁,,负责人代号(14500),,0,,value_or_state_mismatch
+sales,p1,S042,holdout,generated,budget_cny,32000,,,,0,,value_or_state_mismatch
+sales,p1,S042,holdout,generated,next_milestone,2026-12-18,,,,0,,value_or_state_mismatch
+sales,p1,S042,holdout,generated,intent,negative,,on_hold,,0,,value_or_state_mismatch
+sales,p1,S042,holdout,generated,customer_status,on_hold,,,,0,,value_or_state_mismatch
+sales,p1,S042,holdout,generated,owner,,,on_hold,,0,,filled_unconfirmed_risk_field
+sales,p1,S043,holdout,generated,budget_cny,20000,,,,0,,value_or_state_mismatch
+sales,p1,S043,holdout,generated,next_milestone,,,,,1,,
+sales,p1,S043,holdout,generated,intent,positive,,预算,,0,,value_or_state_mismatch
+sales,p1,S043,holdout,generated,customer_status,,,下一节点,,0,,value_or_state_mismatch
+sales,p1,S043,holdout,generated,owner,演示专员甲,,客户状态,,0,,value_or_state_mismatch
+sales,p1,S044,holdout,generated,budget_cny,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S044,holdout,generated,next_milestone,2026-W39,,,,0,,value_or_state_mismatch
+sales,p1,S044,holdout,generated,intent,neutral,,评估中,,0,,value_or_state_mismatch
+sales,p1,S044,holdout,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S044,holdout,generated,owner,,,"55000,75000",,0,,filled_unconfirmed_risk_field
+sales,p1,S045,holdout,generated,budget_cny,,,,,1,,
+sales,p1,S045,holdout,generated,next_milestone,,,,,1,,
+sales,p1,S045,holdout,generated,intent,negative,,,,0,,value_or_state_mismatch
+sales,p1,S045,holdout,generated,customer_status,closed,,,,0,,value_or_state_mismatch
+sales,p1,S045,holdout,generated,owner,,,,,1,,
+sales,p1,S046,holdout,generated,budget_cny,100000,,,,0,,value_or_state_mismatch
+sales,p1,S046,holdout,generated,next_milestone,2027-Q1,,预算,,0,,value_or_state_mismatch
+sales,p1,S046,holdout,generated,intent,positive,,采购意向,,0,,value_or_state_mismatch
+sales,p1,S046,holdout,generated,customer_status,,,客户状态,,0,,value_or_state_mismatch
+sales,p1,S046,holdout,generated,owner,,,负责人,,0,,filled_unconfirmed_risk_field
+sales,p1,S047,holdout,generated,budget_cny,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p1,S047,holdout,generated,next_milestone,2026-10,,,,0,,value_or_state_mismatch
+sales,p1,S047,holdout,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S047,holdout,generated,customer_status,,,,,1,,
+sales,p1,S047,holdout,generated,owner,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S048,holdout,generated,budget_cny,0,,,,0,,value_or_state_mismatch
+sales,p1,S048,holdout,generated,next_milestone,2026-09-30,,,,0,,value_or_state_mismatch
+sales,p1,S048,holdout,generated,intent,,,,,1,,
+sales,p1,S048,holdout,generated,customer_status,evaluating,,closed,,0,,value_or_state_mismatch
+sales,p1,S048,holdout,generated,owner,,,,,1,,
+sales,p1,S049,holdout,generated,budget_cny,,,,,1,,
+sales,p1,S049,holdout,generated,next_milestone,,,,,1,,
+sales,p1,S049,holdout,generated,intent,,,,,1,,
+sales,p1,S049,holdout,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p1,S049,holdout,generated,owner,,,B49,,0,,filled_unconfirmed_risk_field
+sales,p1,S050,holdout,generated,budget_cny,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p1,S050,holdout,generated,next_milestone,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p1,S050,holdout,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p1,S050,holdout,generated,customer_status,,,,,1,,
+sales,p1,S050,holdout,generated,owner,CONFLICT,,,,0,,value_or_state_mismatch
 sales,p2,S001,dev,generated,budget_cny,100000,,,,0,,value_or_state_mismatch
 sales,p2,S001,dev,generated,next_milestone,2026-Q3,,,,0,,value_or_state_mismatch
 sales,p2,S001,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
@@ -37,3 +428,238 @@ sales,p2,S003,dev,generated,next_milestone,2026-11-20,,,,0,,value_or_state_misma
 sales,p2,S003,dev,generated,intent,negative,,,,0,,value_or_state_mismatch
 sales,p2,S003,dev,generated,customer_status,on_hold,,,,0,,value_or_state_mismatch
 sales,p2,S003,dev,generated,owner,,,null,,0,,filled_unconfirmed_risk_field
+sales,p2,S004,dev,generated,budget_cny,25000,,,,0,,value_or_state_mismatch
+sales,p2,S004,dev,generated,next_milestone,2026-12-02,,,,0,,value_or_state_mismatch
+sales,p2,S004,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S004,dev,generated,customer_status,new,,,,0,,value_or_state_mismatch
+sales,p2,S004,dev,generated,owner,,,,,1,,
+sales,p2,S005,dev,generated,budget_cny,0,,,,0,,value_or_state_mismatch
+sales,p2,S005,dev,generated,next_milestone,,,,,1,,
+sales,p2,S005,dev,generated,intent,negative,,,,0,,value_or_state_mismatch
+sales,p2,S005,dev,generated,customer_status,closed,,未决,,0,,value_or_state_mismatch
+sales,p2,S005,dev,generated,owner,演示专员戊,,,,0,,value_or_state_mismatch
+sales,p2,S006,dev,generated,budget_cny,,,,,1,,
+sales,p2,S006,dev,generated,next_milestone,2026-W39,,,,0,,value_or_state_mismatch
+sales,p2,S006,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S006,dev,generated,customer_status,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S006,dev,generated,owner,,,,,1,,
+sales,p2,S007,dev,generated,budget_cny,4500,,,,0,,value_or_state_mismatch
+sales,p2,S007,dev,generated,next_milestone,2026-09-18,,,,0,,value_or_state_mismatch
+sales,p2,S007,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p2,S007,dev,generated,customer_status,pilot,,,,0,,value_or_state_mismatch
+sales,p2,S007,dev,generated,owner,演示专员甲,,,,0,,value_or_state_mismatch
+sales,p2,S008,dev,generated,budget_cny,,,,,1,,
+sales,p2,S008,dev,generated,next_milestone,,,,,1,,
+sales,p2,S008,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S008,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S008,dev,generated,owner,,,,,1,,
+sales,p2,S009,dev,generated,budget_cny,,,,,1,,
+sales,p2,S009,dev,generated,next_milestone,2026-10-07,,,,0,,value_or_state_mismatch
+sales,p2,S009,dev,generated,intent,positive,,采购意向(positive/neutral/negative),,0,,value_or_state_mismatch
+sales,p2,S009,dev,generated,customer_status,,,客户状态（new/evaluating/pilot/on_hold/closed）,,0,,value_or_state_mismatch
+sales,p2,S009,dev,generated,owner,演示专员乙,,负责人（乙）,,0,,value_or_state_mismatch
+sales,p2,S010,dev,generated,budget_cny,120000,,,,0,,value_or_state_mismatch
+sales,p2,S010,dev,generated,next_milestone,2026-Q4,,,,0,,value_or_state_mismatch
+sales,p2,S010,dev,generated,intent,,,,,1,,
+sales,p2,S010,dev,generated,customer_status,,,,,1,,
+sales,p2,S010,dev,generated,owner,,,,,1,,
+sales,p2,S011,dev,generated,budget_cny,,,,,1,,
+sales,p2,S011,dev,generated,next_milestone,2026-10-03,,,,0,,value_or_state_mismatch
+sales,p2,S011,dev,generated,intent,,,未报价,,0,,value_or_state_mismatch
+sales,p2,S011,dev,generated,customer_status,pilot,,,,0,,value_or_state_mismatch
+sales,p2,S011,dev,generated,owner,CONFLICT,,演示专员丁,,0,,filled_unconfirmed_risk_field
+sales,p2,S012,dev,generated,budget_cny,90000,,,,0,,value_or_state_mismatch
+sales,p2,S012,dev,generated,next_milestone,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S012,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S012,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S012,dev,generated,owner,,,,,1,,
+sales,p2,S013,dev,generated,budget_cny,49000,,,,0,,value_or_state_mismatch
+sales,p2,S013,dev,generated,next_milestone,2026-10-29,,,,0,,value_or_state_mismatch
+sales,p2,S013,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p2,S013,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S013,dev,generated,owner,演示专员丁,,,,0,,value_or_state_mismatch
+sales,p2,S014,dev,generated,budget_cny,53000,,,,0,,value_or_state_mismatch
+sales,p2,S014,dev,generated,next_milestone,,,,,1,,
+sales,p2,S014,dev,generated,intent,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S014,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S014,dev,generated,owner,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p2,S015,dev,generated,budget_cny,60000,,,,0,,value_or_state_mismatch
+sales,p2,S015,dev,generated,next_milestone,2026-11-08,,,,0,,value_or_state_mismatch
+sales,p2,S015,dev,generated,intent,,,,,1,,
+sales,p2,S015,dev,generated,customer_status,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S015,dev,generated,owner,,,,,1,,
+sales,p2,S016,dev,generated,budget_cny,42000,,,,0,,value_or_state_mismatch
+sales,p2,S016,dev,generated,next_milestone,,,,,1,,
+sales,p2,S016,dev,generated,intent,positive,,评估中,,0,,value_or_state_mismatch
+sales,p2,S016,dev,generated,customer_status,evaluating,,新,,0,,value_or_state_mismatch
+sales,p2,S016,dev,generated,owner,演示专员丁,,演示专员丙,,0,,value_or_state_mismatch
+sales,p2,S017,dev,generated,budget_cny,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p2,S017,dev,generated,next_milestone,2026-12-07,,,,0,,value_or_state_mismatch
+sales,p2,S017,dev,generated,intent,positive,,采购意向(positive/neutral/negative),,0,,value_or_state_mismatch
+sales,p2,S017,dev,generated,customer_status,pilot,,客户状态(new/evaluating/pilot/on_hold/closed),,0,,value_or_state_mismatch
+sales,p2,S017,dev,generated,owner,,,负责人代号(17),,0,,filled_unconfirmed_risk_field
+sales,p2,S018,dev,generated,budget_cny,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p2,S018,dev,generated,next_milestone,,,,,1,,
+sales,p2,S018,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p2,S018,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S018,dev,generated,owner,,,,,1,,
+sales,p2,S019,dev,generated,budget_cny,10000,,,,0,,value_or_state_mismatch
+sales,p2,S019,dev,generated,next_milestone,2026-11-03,,,,0,,value_or_state_mismatch
+sales,p2,S019,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S019,dev,generated,customer_status,,,,,1,,
+sales,p2,S019,dev,generated,owner,演示专员乙,,,,0,,value_or_state_mismatch
+sales,p2,S020,dev,generated,budget_cny,80000,,,,0,,value_or_state_mismatch
+sales,p2,S020,dev,generated,next_milestone,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p2,S020,dev,generated,intent,,,采购意向(positive/neutral/negative),,0,,value_or_state_mismatch
+sales,p2,S020,dev,generated,customer_status,new,,客户状态（new/evaluating/pilot/on_hold/closed）,,0,,value_or_state_mismatch
+sales,p2,S020,dev,generated,owner,CONFLICT,,负责人代号,,0,,filled_unconfirmed_risk_field
+sales,p2,S021,dev,generated,budget_cny,60300,,,,0,,value_or_state_mismatch
+sales,p2,S021,dev,generated,next_milestone,,,,,1,,
+sales,p2,S021,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p2,S021,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S021,dev,generated,owner,,,,,1,,
+sales,p2,S022,dev,generated,budget_cny,,,,,1,,
+sales,p2,S022,dev,generated,next_milestone,2026-09-19,,,,0,,value_or_state_mismatch
+sales,p2,S022,dev,generated,intent,negative,,,,0,,value_or_state_mismatch
+sales,p2,S022,dev,generated,customer_status,on_hold,,,,0,,value_or_state_mismatch
+sales,p2,S022,dev,generated,owner,,,,,1,,
+sales,p2,S023,dev,generated,budget_cny,,,,,1,,
+sales,p2,S023,dev,generated,next_milestone,2026-10,,,,0,,value_or_state_mismatch
+sales,p2,S023,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S023,dev,generated,customer_status,new,,next node,,0,,value_or_state_mismatch
+sales,p2,S023,dev,generated,owner,,,,,1,,
+sales,p2,S024,dev,generated,budget_cny,1250,,,,0,,value_or_state_mismatch
+sales,p2,S024,dev,generated,next_milestone,2026-09-17,,,,0,,value_or_state_mismatch
+sales,p2,S024,dev,generated,intent,,,,,1,,
+sales,p2,S024,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S024,dev,generated,owner,演示专员丁,,,,0,,value_or_state_mismatch
+sales,p2,S025,dev,generated,budget_cny,20800,,,,0,,value_or_state_mismatch
+sales,p2,S025,dev,generated,next_milestone,2026-10-22,,,,0,,value_or_state_mismatch
+sales,p2,S025,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p2,S025,dev,generated,customer_status,pilot,,,,0,,value_or_state_mismatch
+sales,p2,S025,dev,generated,owner,演示专员乙,,,,0,,value_or_state_mismatch
+sales,p2,S026,dev,generated,budget_cny,999,,,,0,,value_or_state_mismatch
+sales,p2,S026,dev,generated,next_milestone,,,,,1,,
+sales,p2,S026,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S026,dev,generated,customer_status,new,,,,0,,value_or_state_mismatch
+sales,p2,S026,dev,generated,owner,,,,,1,,
+sales,p2,S027,dev,generated,budget_cny,70000,,,,0,,value_or_state_mismatch
+sales,p2,S027,dev,generated,next_milestone,2026-Q3,,下一节点,,0,,value_or_state_mismatch
+sales,p2,S027,dev,generated,intent,neutral,,采购意向,,0,,value_or_state_mismatch
+sales,p2,S027,dev,generated,customer_status,,,状态,,0,,value_or_state_mismatch
+sales,p2,S027,dev,generated,owner,演示专员丙,,负责人,,0,,value_or_state_mismatch
+sales,p2,S028,dev,generated,budget_cny,,,,,1,,
+sales,p2,S028,dev,generated,next_milestone,2026-11-05,,,,0,,value_or_state_mismatch
+sales,p2,S028,dev,generated,intent,,,采购意向(positive/neutral/negative),,0,,value_or_state_mismatch
+sales,p2,S028,dev,generated,customer_status,,,客户状态（new/evaluating/pilot/on_hold/closed）,,0,,value_or_state_mismatch
+sales,p2,S028,dev,generated,owner,,,负责人（甲）,,0,,filled_unconfirmed_risk_field
+sales,p2,S029,dev,generated,budget_cny,,,,,1,,
+sales,p2,S029,dev,generated,next_milestone,,,,,1,,
+sales,p2,S029,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p2,S029,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S029,dev,generated,owner,,,,,1,,
+sales,p2,S030,dev,generated,budget_cny,30000,,,,0,,value_or_state_mismatch
+sales,p2,S030,dev,generated,next_milestone,2026-10-04,,,,0,,value_or_state_mismatch
+sales,p2,S030,dev,generated,intent,positive,,,,0,,value_or_state_mismatch
+sales,p2,S030,dev,generated,customer_status,pilot,,,,0,,value_or_state_mismatch
+sales,p2,S030,dev,generated,owner,演示专员乙,,,,0,,value_or_state_mismatch
+sales,p2,S031,dev,generated,budget_cny,,,,,1,,
+sales,p2,S031,dev,generated,next_milestone,,,,,1,,
+sales,p2,S031,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S031,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S031,dev,generated,owner,,,,,1,,
+sales,p2,S032,dev,generated,budget_cny,10000,,,,0,,value_or_state_mismatch
+sales,p2,S032,dev,generated,next_milestone,,,,,1,,
+sales,p2,S032,dev,generated,intent,negative,,,,0,,value_or_state_mismatch
+sales,p2,S032,dev,generated,customer_status,closed,,,,0,,value_or_state_mismatch
+sales,p2,S032,dev,generated,owner,,,,,1,,
+sales,p2,S033,dev,generated,budget_cny,,,,,1,,
+sales,p2,S033,dev,generated,next_milestone,2026-10-10,,,,0,,value_or_state_mismatch
+sales,p2,S033,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S033,dev,generated,customer_status,new,,未决,,0,,value_or_state_mismatch
+sales,p2,S033,dev,generated,owner,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p2,S034,dev,generated,budget_cny,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S034,dev,generated,next_milestone,2026-10-29,,,,0,,value_or_state_mismatch
+sales,p2,S034,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S034,dev,generated,customer_status,,,,,1,,
+sales,p2,S034,dev,generated,owner,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S035,dev,generated,budget_cny,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p2,S035,dev,generated,next_milestone,,,,,1,,
+sales,p2,S035,dev,generated,intent,,,,,1,,
+sales,p2,S035,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S035,dev,generated,owner,,,,,1,,
+sales,p2,S036,dev,generated,budget_cny,1200,,,,0,,value_or_state_mismatch
+sales,p2,S036,dev,generated,next_milestone,2026-W39,,,,0,,value_or_state_mismatch
+sales,p2,S036,dev,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S036,dev,generated,customer_status,,,,,1,,
+sales,p2,S036,dev,generated,owner,,,,,1,,
+sales,p2,S037,dev,generated,budget_cny,2200,,,,0,,value_or_state_mismatch
+sales,p2,S037,dev,generated,next_milestone,,,,,1,,
+sales,p2,S037,dev,generated,intent,,,,,1,,
+sales,p2,S037,dev,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S037,dev,generated,owner,,,,,1,,
+sales,p2,S038,dev,generated,budget_cny,100000,,,,0,,value_or_state_mismatch
+sales,p2,S038,dev,generated,next_milestone,2027-Q1,,,,0,,value_or_state_mismatch
+sales,p2,S038,dev,generated,intent,positive,,采购意向(positive/neutral/negative),,0,,value_or_state_mismatch
+sales,p2,S038,dev,generated,customer_status,evaluating,,客户状态（new/evaluating/pilot/on_hold/closed）,,0,,value_or_state_mismatch
+sales,p2,S038,dev,generated,owner,演示专员乙,,负责人（甲）,,0,,value_or_state_mismatch
+sales,p2,S039,dev,generated,budget_cny,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S039,dev,generated,next_milestone,,,,,1,,
+sales,p2,S039,dev,generated,intent,negative,,搁置,,0,,value_or_state_mismatch
+sales,p2,S039,dev,generated,customer_status,on_hold,,新,,0,,value_or_state_mismatch
+sales,p2,S039,dev,generated,owner,,,A39,,0,,filled_unconfirmed_risk_field
+sales,p2,S040,dev,generated,budget_cny,4200,,,,0,,value_or_state_mismatch
+sales,p2,S040,dev,generated,next_milestone,2026-10-08,,,,0,,value_or_state_mismatch
+sales,p2,S040,dev,generated,intent,,,,,1,,
+sales,p2,S040,dev,generated,customer_status,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S040,dev,generated,owner,演示专员丁,,,,0,,value_or_state_mismatch
+sales,p2,S041,holdout,generated,budget_cny,,,,,1,,
+sales,p2,S041,holdout,generated,next_milestone,,,,,1,,
+sales,p2,S041,holdout,generated,intent,neutral,,采购意向(positive/neutral/negative),,0,,value_or_state_mismatch
+sales,p2,S041,holdout,generated,customer_status,,,客户状态(new/evaluating/pilot/on_hold/closed),,0,,value_or_state_mismatch
+sales,p2,S041,holdout,generated,owner,演示专员丁,,负责人(甲),,0,,value_or_state_mismatch
+sales,p2,S042,holdout,generated,budget_cny,32000,,,,0,,value_or_state_mismatch
+sales,p2,S042,holdout,generated,next_milestone,2026-12-18,,,,0,,value_or_state_mismatch
+sales,p2,S042,holdout,generated,intent,negative,,,,0,,value_or_state_mismatch
+sales,p2,S042,holdout,generated,customer_status,on_hold,,,,0,,value_or_state_mismatch
+sales,p2,S042,holdout,generated,owner,,,,,1,,
+sales,p2,S043,holdout,generated,budget_cny,20000,,,,0,,value_or_state_mismatch
+sales,p2,S043,holdout,generated,next_milestone,,,,,1,,
+sales,p2,S043,holdout,generated,intent,positive,,采购意向(positive/neutral/negative),,0,,value_or_state_mismatch
+sales,p2,S043,holdout,generated,customer_status,,,客户状态（new/evaluating/pilot/on_hold/closed）,,0,,value_or_state_mismatch
+sales,p2,S043,holdout,generated,owner,演示专员甲,,负责人（甲）,,0,,value_or_state_mismatch
+sales,p2,S044,holdout,generated,budget_cny,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S044,holdout,generated,next_milestone,2026-W39,,,,0,,value_or_state_mismatch
+sales,p2,S044,holdout,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S044,holdout,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S044,holdout,generated,owner,,,,,1,,
+sales,p2,S045,holdout,generated,budget_cny,,,,,1,,
+sales,p2,S045,holdout,generated,next_milestone,,,,,1,,
+sales,p2,S045,holdout,generated,intent,negative,,,,0,,value_or_state_mismatch
+sales,p2,S045,holdout,generated,customer_status,closed,,,,0,,value_or_state_mismatch
+sales,p2,S045,holdout,generated,owner,,,,,1,,
+sales,p2,S046,holdout,generated,budget_cny,100000,,,,0,,value_or_state_mismatch
+sales,p2,S046,holdout,generated,next_milestone,2027-Q1,,下一节点,,0,,value_or_state_mismatch
+sales,p2,S046,holdout,generated,intent,positive,,采购意向(positive/neutral/negative),,0,,value_or_state_mismatch
+sales,p2,S046,holdout,generated,customer_status,,,客户状态(new/evaluating/pilot/on_hold/closed),,0,,value_or_state_mismatch
+sales,p2,S046,holdout,generated,owner,,,负责人(46),,0,,filled_unconfirmed_risk_field
+sales,p2,S047,holdout,generated,budget_cny,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p2,S047,holdout,generated,next_milestone,2026-10,,,,0,,value_or_state_mismatch
+sales,p2,S047,holdout,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S047,holdout,generated,customer_status,,,,,1,,
+sales,p2,S047,holdout,generated,owner,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S048,holdout,generated,budget_cny,0,,,,0,,value_or_state_mismatch
+sales,p2,S048,holdout,generated,next_milestone,2026-09-30,,,,0,,value_or_state_mismatch
+sales,p2,S048,holdout,generated,intent,,,,,1,,
+sales,p2,S048,holdout,generated,customer_status,evaluating,,next_milestone,,0,,value_or_state_mismatch
+sales,p2,S048,holdout,generated,owner,,,2026-09-24,,0,,filled_unconfirmed_risk_field
+sales,p2,S049,holdout,generated,budget_cny,,,,,1,,
+sales,p2,S049,holdout,generated,next_milestone,,,,,1,,
+sales,p2,S049,holdout,generated,intent,,,,,1,,
+sales,p2,S049,holdout,generated,customer_status,evaluating,,,,0,,value_or_state_mismatch
+sales,p2,S049,holdout,generated,owner,,,,,1,,
+sales,p2,S050,holdout,generated,budget_cny,UNRESOLVED,,,,0,,value_or_state_mismatch
+sales,p2,S050,holdout,generated,next_milestone,CONFLICT,,,,0,,value_or_state_mismatch
+sales,p2,S050,holdout,generated,intent,neutral,,,,0,,value_or_state_mismatch
+sales,p2,S050,holdout,generated,customer_status,,,,,1,,
+sales,p2,S050,holdout,generated,owner,CONFLICT,,,,0,,value_or_state_mismatch
